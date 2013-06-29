@@ -53,7 +53,7 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
 - You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch. First add the organization master as a remote, then pull changes
-  ```git remote add upstream https://github.com/pysal/pysal.git```
+  ```git remote add upstream https://github.com/pysal/pysal.git```  
   ```git pull upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
