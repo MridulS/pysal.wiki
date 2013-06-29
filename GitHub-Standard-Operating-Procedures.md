@@ -1,4 +1,6 @@
 ## Initial Setup
+PySAL went to the Pull Request model at the 2013 SciPy Conference. Read more [here](https://help.github.com/articles/using-pull-requests)
+
 - Create your own account on GitHub
 - Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account
 - On a laptop/desktop client, clone master from you GitHub account  
