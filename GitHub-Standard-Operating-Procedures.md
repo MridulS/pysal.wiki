@@ -1,10 +1,14 @@
-
 ## Initial Setup
 - Create your own account on GitHub
 - Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account
 - On a laptop/desktop client, clone master from you GitHub account  
   ```git clone https://github.com/sjsrey/pysal.git```
   change ``sjsrey`` to ``username``
+
+### Additional Resources for Setup
+  
+ - [http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup](http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup)
+ - [https://github.com/corranwebster/SciPy2013](https://github.com/corranwebster/SciPy2013)
 
 ## Development
 
