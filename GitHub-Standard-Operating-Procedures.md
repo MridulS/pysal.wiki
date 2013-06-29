@@ -22,6 +22,7 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
  3. Make your changes
  4. When you are happy with your changes run the tests on your client
     ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```
+ 5. If the tests pass you can push the branch to the PySAL repository on *your* personal GitHub account
  3. Check which files have been changed
     ```git status```
  4. Add the files that you want to go into a pull request with
@@ -30,5 +31,3 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
     ```git commit```
  5. Push your changes to your PySAL repos on GitHub
     ```git push origin bugfix```
-
- 5. If the tests pass you can push the branch to the PySAL repository on *your* personal GitHub account
