@@ -1,7 +1,7 @@
 ## Introduction
 PySAL went to the [Pull Request model](https://help.github.com/articles/using-pull-requests) at the 2013 SciPy Conference. Basically this involves the following components
 
- - The organization GitHub account that has the master branch
+ - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal)
  - Personal GitHub accounts for each developer
  - Local desktop or laptop git clients
 
@@ -45,3 +45,17 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
     ```git commit```
  5. Push your changes to your PySAL repos on GitHub
     ```git push origin bugfix```
+
+## Pull Request
+
+- After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
+- If you pull request has been reviewed and accepted, your contributions will now bin in the organization master branch
+- At this point on your client you can go ahead and delete the branch
+  ```git branch -d bugfix```
+- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch
+  ```git pull upstream master```
+- Then push from your local client to your GitHub account
+  ```git push origin master```
+- At this point the three master repos (organization, your GitHub account, and your client) are all in sync.
+
+
