@@ -1,4 +1,3 @@
-# Guide for PySAL Developers working on GitHub
 
 ## Initial Setup
 - Create your own account on GitHub
