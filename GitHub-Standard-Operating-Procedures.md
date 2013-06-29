@@ -52,11 +52,11 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
 - If your pull request has been reviewed and accepted, your contributions will now be in  the organization master branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
-- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch
+- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch. First add the organization master as a remote, then pull changes
+  ```git remote add upstream https://github.com/pysal/pysal.git```
   ```git pull upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
 - At this point the three master repos (organization, your GitHub account, and your client) are all in sync.
 - Move on to the next feature or bug fix.
-
 
