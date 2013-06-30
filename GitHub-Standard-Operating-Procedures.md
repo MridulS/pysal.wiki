@@ -6,7 +6,7 @@ PySAL went to the [Pull Request model](https://help.github.com/articles/using-pu
  - Local desktop or laptop git clients
 
 A high level overview of our model and these components is as follows. All work will be submitted via pull requests.
-Developers will work on branches on their local clients, push these branches to their GitHub repos and issue a pull request to the organization GitHub account. One of the other developers must review the Pull Request and accept it, or if there are issues - discuss them with the submitter. This will ensure that the developers have a better understanding of the code base *and* we catch problems before they enter ```master```.
+Developers will work on branches on their local clients, push these branches to their GitHub repos and issue a pull request to the organization GitHub account. One of the other developers must review the Pull Request and merge it or, if there are issues, discuss them with the submitter. This will ensure that the developers have a better understanding of the code base *and* we catch problems before they enter ```master```.
 
 Setting this all up is described in more detail below.
 
