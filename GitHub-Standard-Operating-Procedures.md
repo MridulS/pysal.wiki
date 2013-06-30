@@ -11,13 +11,12 @@ Developers will work on branches on their local clients, push these branches to 
 Setting this all up is described in more detail below.
 
 ## Initial Setup
-PySAL went to the Pull Request model at the 2013 SciPy Conference. Read more [here](https://help.github.com/articles/using-pull-requests)
 
-- Create your own account on GitHub
+- If you don't have one yet, create your own account on GitHub
 - Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account
 - On a laptop/desktop client, clone master from you GitHub account  
   ```git clone https://github.com/sjsrey/pysal.git```
-  change ``sjsrey`` to ``username``
+  change ``sjsrey`` to ``yourUsername``
 
 ### Additional Resources for Setup
   
