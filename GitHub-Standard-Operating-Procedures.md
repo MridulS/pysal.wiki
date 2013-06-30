@@ -48,7 +48,7 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
 ## Pull Request
 
 - After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
-- If your pull request has been reviewed and accepted, your contributions will now be in  the organization master branch
+- If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization master branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
 - You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch. First add the organization master as a remote, then pull changes
