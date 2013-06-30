@@ -56,6 +56,6 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
   ```git pull upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
-- At this point the three master repos (organization, your GitHub account, and your client) are all in sync.
+- At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
 - Move on to the next feature or bug fix.
 
