@@ -22,7 +22,8 @@ Setting this all up is described in more detail below.
 ### Additional Resources for Setup
   
  - [http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup](http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup)
- - [https://github.com/corranwebster/SciPy2013](https://github.com/corranwebster/SciPy2013)
+ - [https://github.com/corranwebster/SciPy2013](https://github.com/corranwebster/SciPy2013)  
+ - [blog post](http://nvie.com/posts/a-successful-git-branching-model)
 
 ## Development
 
@@ -59,6 +60,3 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
   ```git push origin master```
 - At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
 - Move on to the next feature or bug fix.
-
-## Other Resources
-[blog post](http://nvie.com/posts/a-successful-git-branching-model)
