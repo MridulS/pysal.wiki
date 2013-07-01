@@ -13,7 +13,8 @@ Setting this all up is described in more detail below.
 ## Initial Setup
 
 - If you don't have one yet, create your own account on GitHub
-- Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account
+- Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account  
+-- [Article on forking](https://help.github.com/articles/fork-a-repo)
 - On a laptop/desktop client, clone master from you GitHub account  
   ```git clone https://github.com/sjsrey/pysal.git```
   change ``sjsrey`` to ``yourUsername``
@@ -58,4 +59,3 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
   ```git push origin master```
 - At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
 - Move on to the next feature or bug fix.
-
