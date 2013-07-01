@@ -22,8 +22,7 @@ Setting this all up is described in more detail below.
 ### Additional Resources for Setup
   
  - [http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup](http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup)
- - [https://github.com/corranwebster/SciPy2013](https://github.com/corranwebster/SciPy2013)  
- - [blog post](http://nvie.com/posts/a-successful-git-branching-model)
+ - [https://github.com/corranwebster/SciPy2013](https://github.com/corranwebster/SciPy2013)
 
 ## Development
 
