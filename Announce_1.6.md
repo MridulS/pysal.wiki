@@ -8,7 +8,7 @@ geocomputation written in Python. PySAL 1.6, the seventh official
 release of PySAL brings the following key enhancements:
 
 
-### spatial weights (weights)
+### Spatial weights (weights)
 
  * optimized contiguity builder
  * explicit checks for disconnected observations (islands)
@@ -16,7 +16,7 @@ release of PySAL brings the following key enhancements:
  * handle coincident points in construction of distance based weights 
  * optimized construction of knn weights
 
-### spatial regression (spreg)
+### Spatial regression (spreg)
 
  * Chow test on spatial autoregressive coefficient in error, lag and combination models
  * Kernel based weights specialized for HAC estimators
