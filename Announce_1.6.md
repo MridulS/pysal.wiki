@@ -64,7 +64,7 @@ PySAL's home is here
 http://pysal.org/
 
 The developer's site is here
-http://code.google.com/p/pysal/
+https://github.com/pysal/pysal
 
 ## Mailing Lists
 Please see the developer's list here
@@ -75,7 +75,7 @@ http://groups.google.com/group/openspace-list
 
 ## Bug reports and feature requests
 To search for or report bugs, as well as request enhancements, please see
-http://code.google.com/p/pysal/issues/list
+https://github.com/pysal/pysal/issues
 
 ## License information
 See the file "LICENSE.txt" for information on the history of this
