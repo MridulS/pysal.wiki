@@ -16,7 +16,7 @@ release of PySAL brings the following key enhancements:
 
 ### Spatial regression (spreg)
 
- * Chow test on spatial autoregressive coefficient in error, lag and combination models
+ * Chow test on spatial autoregressive coefficient in error, lag and combination regime models
  * Kernel based weights specialized for HAC estimators
  * Group-wise heteroskedasticity correction for OLS models with regimes
  * Optimal GMM estimator to account for heteroskedasticity in TSLS models with regimes
