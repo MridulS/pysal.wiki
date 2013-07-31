@@ -48,15 +48,18 @@ In addition, 1.5 marks the first release since PySAL moved from Google Code to G
     * pysal.FileIO — PySAL FileIO: Module for reading and writing various file types in a Pythonic way
 
 ## Downloads
-Binary installers and source distributions are available for download at
-http://code.google.com/p/pysal/downloads/list
+
+Source distributions are available at
+http://pypi.python.org/pypi/PySAL
+
+Binary installers are availble from the [GeoDa Center for Geospatial Analysis and Computation](https://geodacenter.asu.edu/projects/pysal)
 
 PySAL can also be installed with pip or easy_install.
 
 
 ## Documentation
 The documentation site is here
-http://pysal.geodacenter.org/1.6
+http://pythonhosted.org/PySAL/
 
 
 ## Web sites
