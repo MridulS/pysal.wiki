@@ -20,6 +20,8 @@ release of PySAL brings the following key enhancements:
 
  * Chow test on spatial autoregressive coefficient in error, lag and combination models
  * Kernel based weights specialized for HAC estimators
+ * Group-wise heteroskedasticity correction for OLS models with regimes
+ * Optimal GMM estimator to account for heteroskedasticity in TSLS models with regimes
 
 ### Spatial inequality (inequality)
 
