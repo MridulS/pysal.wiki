@@ -31,7 +31,7 @@ release of PySAL brings the following key enhancements:
 
  * Robust segment intersection tests
 
-### Spatial Dynamics
+### Spatial Dynamics (spatial_dynamics)
  
  * Datetime support in space-time interaction module
  * Improved handling of larger datasets in space-time interaction module
