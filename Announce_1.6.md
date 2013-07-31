@@ -10,11 +10,11 @@ release of PySAL brings the following key enhancements:
 
 ### Spatial weights (weights)
 
- * optimized contiguity builder
- * explicit checks for disconnected observations (islands)
- * lightweight sparse weights class
- * handle coincident points in construction of distance based weights 
- * optimized construction of knn weights
+ * Optimized contiguity builder
+ * Explicit checks for disconnected observations (islands)
+ * Lightweight sparse weights class
+ * Handle coincident points in construction of distance based weights 
+ * Optimized construction of knn weights
 
 ### Spatial regression (spreg)
 
@@ -32,7 +32,7 @@ release of PySAL brings the following key enhancements:
 
 among the 246 commits and bug fixes since the last release, 6 months ago.
 
-In addition, 1.5 marks the first release since PySAL moved from Google Code to GitHub
+In addition, 1.6 marks the first release since PySAL moved from Google Code to GitHub
 
 ## PySAL modules
 
