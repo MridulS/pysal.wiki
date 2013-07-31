@@ -7,29 +7,28 @@ PySAL is a library of tools for spatial data analysis and
 geocomputation written in Python. PySAL 1.6, the seventh official
 release of PySAL brings the following key enhancements:
 
+
+### spatial weights (weights)
+
+ * optimized contiguity builder
+ * explicit checks for disconnected observations (islands)
+ * lightweight sparse weights class
+ * handle coincident points in construction of distance based weights 
+ * optimized construction of knn weights
+
 ### spatial regression (spreg)
 
-Adding regime classes for all GM methods and OLS available in pysal.spreg,
-i.e. OLS, TSLS, spatial lag models, spatial error models and SARAR models. All
-tests and heteroskedasticity corrections/estimators currently available in
-pysal.spreg apply to regime models (e.g. White, HAC and KP-HET). With the
-regimes, it is possible to estimate models that have:
+ * Chow test on spatial autoregressive coefficient in error, lag and combination models
+ * Kernel based weights specialized for HAC estimators
 
- * Common or regime-specific error variance; Common or regime-specific
- * Coefficients for all variables or for a selection of variables
- * Common or regime-specific constant term
+### Spatial inequality (inequality)
 
+ * Spatial decomposition of the Gini coefficient
  
-### FileIO
+### Computational geometry (cg)
 
-  * support for kwt
+ * Robust segment intersection tests
 
-### contrib modules (sandbox modules, not in core)
-
-  * shapely 
-  * mapping
-  * network
-  * spatial databases
 
 among the 246 commits and bug fixes since the last release, 6 months ago.
 
