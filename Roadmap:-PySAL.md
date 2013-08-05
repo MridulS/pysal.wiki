@@ -2,7 +2,7 @@ PySAL [releases](http://pythonhosted.org/PySAL/developers/guidelines.html#releas
 
 ## Release 1.7, January 31, 2014
 
-- (H,0) Maximum Likelihood Estimation  (sprep: Luc, Serge)
+- (H,0) Maximum Likelihood Estimation  (spreg: Luc, Serge)
 	- Implement error and lag model ml estimators
 	- Alternative optimization approaches
 - (H,0) Spatial Networks (network: Serge, Jay)
