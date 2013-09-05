@@ -14,7 +14,7 @@ Setting this all up is described in more detail below.
 
 - If you don't have one yet, create your own account on GitHub
 - Fork [pysal/pysal](https://github.com/pysal/pysal/fork) into your personal GitHub account  
--- [Article on forking](https://help.github.com/articles/fork-a-repo)
+  - [Article on forking](https://help.github.com/articles/fork-a-repo)
 - On a laptop/desktop client, clone master from you GitHub account  
   ```git clone https://github.com/sjsrey/pysal.git```
   change ``sjsrey`` to ``yourUsername``
@@ -59,8 +59,8 @@ On your local client proceed as follows:
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
 - You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch:
-  ```git checkout master```
-  ```git pull upstream master```
+   -  ```git checkout master```
+   -  ```git pull upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
 - At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
