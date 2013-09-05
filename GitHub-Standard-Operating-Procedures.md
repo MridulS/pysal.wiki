@@ -28,6 +28,12 @@ Setting this all up is described in more detail below.
 
 Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?labels=bug&milestone=&page=1&state=open) or [enhancements](https://github.com/pysal/pysal/issues?labels=enhancement&milestone=&page=1&state=open) in PySAL.
 
+On your local client proceed as follows:
+
+ 1. Add an upstream remote repository pointing to the PySAL organization repos
+    ```git remote add upstream https://github.com/pysal/pysal.git```  
+ 2. Pull from upstream to get the latest master
+    ```git pull upstream master```
  1. Create a branch on your client
     ```git branch bugfix```
     where ```bugfix``` is the name you want to use for the branch.
@@ -52,8 +58,8 @@ Say you want to work on one of the [bugs](https://github.com/pysal/pysal/issues?
 - If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization master branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
-- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch. First add the organization master as a remote, then pull changes
-  ```git remote add upstream https://github.com/pysal/pysal.git```  
+- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch:
+  ```git checkout master```
   ```git pull upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
