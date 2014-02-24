@@ -19,6 +19,31 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
 
 ## Common Views 
 
+- Maps
+  - Choropleth
+  - LISA
+  - Join Count (BW)
+- Scatter Plots
+  - Moran
+  - Space-Time LISA
+  - Bivariate LISA
+- Densities
+- Lorenz Curve (GINI)
+- Rank Paths (graphs/networks)
+- Rose Diagram
+- Directional LISA
+- Time series (spatial dynamics)
+- Point Patterns
+- Weights
+  - Cardinalities
+    - choropleths
+    - histogram
+  - graph/connectivity
+  - slider for weights explorer
+  - slider for distance weights
+
+
+
 ## Roadmap
 
 Our plan is to proceed in three stages.
