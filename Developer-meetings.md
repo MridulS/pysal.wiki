@@ -38,6 +38,9 @@
         * regular paper(s)
             * Dave regionalization
             * Jay contiguity
+        * birds of a feather session (bof)
+            * pysal-geopandas
+            * spreg-statsmodels
         * sprint
 
 ## other
