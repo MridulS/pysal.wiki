@@ -1,0 +1,60 @@
+# 2014-03-07 dev meeting
+
+----  
+
+
+
+## network module
+
+* update
+    * Scheduled focused mtg with interested devs
+
+## documentation effort
+
+* tutorial
+    * notebook tutorials
+        * books
+        * ipython notebooks
+        * table of contents
+        * use github.io
+        * write content by module
+        * other responsible for rendering
+* notebook
+
+## visualization
+
+* Keep in contrib
+    * Add doc links which are currently missing
+
+## scipy2014
+
+* who is going
+* what do we want to do
+    * options
+        * tutorial  
+            [https://github.com/scipy-conference/scipy-conference/blob/master/mailings/tutorials_announcement.rst](https://github.com/scipy-conference/scipy-conference/blob/master/mailings/tutorials_announcement.rst)
+            * check on the level we want to do
+            * how many
+        * regular paper(s)
+            * Dave regionalization
+            * Jay contiguity
+        * sprint
+
+## other
+
+* split teams
+    * Teams
+        * implementation
+            * Get initial implementation
+            * Widen coverage of spatial analysis in pysal
+        * optimization
+            * Enhance initial implementations
+                * Scale
+                * Speed
+    * Issues
+        * api design is important
+        * flag items as
+            * fast
+            * warning if not
+            * do this upfront
+                * in the documentation
