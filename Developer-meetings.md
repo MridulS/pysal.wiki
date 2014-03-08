@@ -19,7 +19,7 @@
         * use github.io
         * write content by module
         * other responsible for rendering
-* notebook
+
 
 ## visualization
 
