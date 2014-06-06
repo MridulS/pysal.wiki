@@ -2,15 +2,16 @@ PySAL [releases](http://pythonhosted.org/PySAL/developers/guidelines.html#releas
 
 ## Release 1.8, July 31, 2014
 
-* (H,0) Network module (Serge, Jay)
-   * evaluate OSRM for data processing
-   * support non-planar networks
+
+- (H,0) Spatial Networks (network: Serge, Jay)
+	- generation of WED from polyline shapefiles
+	- core spatial analysis algorithms for networks
 - (M,2) Inequality and diversity measures (inequality: Dani, Serge)
 	- diversity indices from Dani’s Amsterdam research
 - (M,1) visualization (contrib: Dani, Serge)
 	- basemap free choropleth mapping
 	- layers
-
+- (M,1) clusterpy integration (serge)
 
 ## Release 1.7, January 31, 2014
 
