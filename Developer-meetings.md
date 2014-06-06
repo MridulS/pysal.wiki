@@ -1,3 +1,18 @@
+# 2014-06-06
+
+- clusterpy
+- wmd
+- new bugs
+- spreg integration and conflicts
+- spreg pandas
+- scipy logistics
+- 1.8 release organization
+  - next meeting June 27 or July 11
+  - release managers
+- other
+
+
+
 # 2014-03-07
 
 ----  
