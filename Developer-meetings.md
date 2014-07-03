@@ -1,3 +1,11 @@
+# 2014-07-03
+
+## Agenda
+
+- 1.8 Release plans
+- SciPy Sprint 
+- Other
+
 # 2014-06-06
 
 ## Agenda
