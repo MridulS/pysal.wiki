@@ -6,6 +6,8 @@
 - SciPy Sprint 
 - Other
 
+[Meeting Notes](https://docs.google.com/document/d/1Fp8BD5gtD310nUYzszelR4MV4LfqLZ8zGmBmW1kE_S8/edit)
+
 # 2014-06-06
 
 ## Agenda
