@@ -61,7 +61,7 @@ On your local client proceed as follows:
   ```git branch -d bugfix```
 - You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch:
    -  ```git checkout master```
-   -  ```git pull upstream master```
+   -  ```git pull --rebase upstream master```
 - Then push from your local client to your GitHub account
   ```git push origin master```
 - At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
