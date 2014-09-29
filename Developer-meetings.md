@@ -1,3 +1,23 @@
+# 2014-09-05
+
+- 1.9 release plans
+	- spatial dynamics
+	- network
+		- jay and me
+		- porting in charlie's stuff
+	- spreg
+		- multilevel (luc + dani)
+		- spatial sur (luc + pedro)
+	- 3.0 port
+		- make a branch and bite the bullet
+- fall sprint
+- other
+	- geonyc
+	- network
+	- d3viz
+		- repos https://github.com/lixun910/PySAL-Viz
+		- slides  https://docs.google.com/presentation/d/10kjHdFRHhf4QQLzhfPz76OFj43C8QN-lE4AW5A_hoyM/edit?usp=sharing
+
 # 2014-07-03
 
 ## Agenda
