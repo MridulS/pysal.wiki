@@ -1,3 +1,22 @@
+# 2014-10-03
+
+## Tentative Agenda
+- Workshops (sr)
+	- foss4g
+	- giscience
+	- narsc
+- Status reports for 1.9 areas
+	- network (jl+sr)
+	- spreg
+		- spatial sur (la, da)
+		- multilevel (la, pa)
+	- point patterns (sr)
+	- 3.0 port (lw, ps)
+	- pysal-viz (xl, da, sr)
+- Notebooks
+- Other
+
+
 # 2014-09-05
 
 - 1.9 release plans
