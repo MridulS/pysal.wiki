@@ -1,3 +1,12 @@
+# 2014-11-07
+
+- network
+- 2-3 port
+- standardization of repr/reports
+- narsc presentations
+- narsc sprint
+- other
+
 # 2014-10-03
 
 ## Tentative Agenda
