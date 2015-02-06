@@ -1,3 +1,44 @@
+# 2015-02-06 
+
+- 1.9 release recap
+	- hard deadline for release
+	- more testing needed
+- 1.10 possibiltiies
+	- network
+		- tests 
+		- docs
+		- optimize
+		- service areas on the network
+		- what is the relationship to networkx
+	- point pattern module
+		- move stuff from network out
+		- wei's stuff rom geocomp
+	- fileio
+		- geojson support
+		- fileio
+		- replace fileio for 2.0
+	- spreg
+		- multilevel
+		- panels
+		- Bayesian methods
+			- probit
+	- spatial dynamics
+		- rank markov
+		- options for spatial markov
+	- esda
+		- crand
+	- region
+		- maxp work
+			- aspiration functions
+			- generalizing the objective function
+			- generalizing across methods
+		- pregion in?
+	- contrib
+		- spatial interaction module 
+	- hadoop and pysal
+- Review issues/tickets
+
+
 # 2014-12-05
 
 - network
