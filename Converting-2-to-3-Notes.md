@@ -28,7 +28,7 @@ from the same place you ran the `python-modernize` command. This will overwrite 
 
 ###Nosetests
 
-To run the nosetests and see what is broken, you should specify that you are using `nosetests-3.4` if your computer has Python 2.7 as its default. Use `pip3 install nosetests` to get the tools for `nosetests-3.4`. 
+To run the nosetests and see what is broken, you should specify that you are using `nosetests-3.4` if your computer has Python 2.7 as its default. Use `pip3 install nose` to get the tools for `nosetests-3.4`. 
 
 One issue is that `nose-exclude` [does not work in Python 3](https://bitbucket.org/kgrandis/nose-exclude/issue/10/test-failures-with-python-3). We currently use `nose-exclude` to avoid testing `contrib`. To prevent `nose` from testing contrib, simply delete the module or move it out of the pysal core, so that it no longer can be called with `pysal.contrib`. _This is a temporary solution_. I think that `nose` can do file exclusion by regexp, which may fix this without using `nose-exclude`. 
 
