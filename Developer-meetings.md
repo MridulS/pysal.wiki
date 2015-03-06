@@ -1,3 +1,19 @@
+# 2015-03-06
+
+## 1.10 priorities
+
+- network enhancement (lead JL)
+- 2-3 port (lead LW)
+- weight construction abstraction (lead SR)
+- code review (lead DF - tentatively)
+
+## Development organization
+
+The leads above will push forward on the three threads. Anyone interested in working on one or more of those threads should ping the lead. We will also create a public branch for each thread and have a wiki page for each thread that documents progress. Leads will create the wiki page and branch for these three areas.
+
+
+
+
 # 2015-02-06 
 
 - 1.9 release recap
