@@ -4,7 +4,7 @@
 
 - network enhancement (lead JL)
 - 2-3 port (lead LW)
-- weight construction abstraction (lead SR)
+- [weight construction abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights) (lead SR)
 - code review (lead DF - tentatively)
 
 ## Development organization
