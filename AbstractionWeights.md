@@ -20,7 +20,9 @@ The following are tightly coupled to shapefiles
 
 Need to generalize these and add Jay's [optimizations][opt] along the way.
 
+## Public Branch
 
+Work on this is being performed in the following branch: [wconstructor](https://github.com/pysal/pysal/tree/wconstructor)
 
 ## Resources
 
