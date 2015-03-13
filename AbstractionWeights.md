@@ -10,6 +10,12 @@ There are two cases to consider here. In the first, the input file already conta
 
 The second case is for files that do not have information on the weights, but rather we need to construct the weights from the data in the file. For example a shapefile, a point file, or a json file. Here is where the refactoring should focus as the contiguity, or distance, builders should be generic and take an internal data structure so that we only have to write it once. The handlers would take the particular input type and convert to this internal format from which the builder would derive the desired weights.
 
+We should support the following cases
+
+- local files
+- uri
+- iterators (as in qgis processing)
+
 
 ## Targets
 
