@@ -16,6 +16,8 @@ We should support the following cases
 - uri
 - iterators (as in qgis processing)
 
+And, we should keep in mind that [everything is a file](http://en.wikipedia.org/wiki/Everything_is_a_file).
+
 
 ## Targets
 
