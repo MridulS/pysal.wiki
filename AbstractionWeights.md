@@ -2,7 +2,7 @@
 
 ## Motivation
 
-Currently we are writing specific handlers for each new type of weight input we want to support. The logic here is that the core logic is the handler has to get to the point were the neighbor dictionary and associated weight dictionary are constructed from the data in the input file.
+Currently we are writing specific handlers for each new type of weight input we want to support. The logic here is that the handler has to get to the point were the neighbor dictionary and associated weight dictionary are constructed from the data in the input file.
 
 This works, but it seems brittle. We may want to refactor this so that we have each input type construct a common intermediate format that is internal. This internal format is then used to construct the specific type of weights.
 
