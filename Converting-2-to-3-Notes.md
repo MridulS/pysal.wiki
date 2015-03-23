@@ -6,7 +6,7 @@ If this is done, we can still focus on a 2.7+ codebase and use automated convers
 
 ### Converting the Code
 
-The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's io branch](https://github.com/ljwolf/pysal/tree/io). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `io` branch, use `mk2`. 
+The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's io branch](https://github.com/ljwolf/pysal/tree/io). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `io` branch, use `mk2`. A good workflow is to add and commit in the `io` branch, then use `mk3` and run tests in 3. Afterwards, use `mk2` to return to the original branch with your modifications. 
 
 The hard way to get this is to use `python-modernize` and `2to3` together, manually creating the branches as needed. 
 
@@ -28,29 +28,25 @@ Then, use the standard `2to3` Python module to convert the now-modernized PySAL 
 
 `2to3 -nw ./pysal`
 
-from the same place you ran the `python-modernize` command. This will overwrite all changed files without making a backup, so that you can add and commit the code easily using git. From here, if you start a `python3` interpreter in the git root, you should be able to `import pysal` without it failing. _This does not mean the library works in total_, as `FileIO` is broken. 
-
-###Nosetests
-
-To run the nosetests and see what is broken, you should specify that you are using `nosetests-3.4` if your computer has Python 2.7 as its default. Use `pip3 install nose` to get the tools for `nosetests-3.4`. 
-
-One issue is that `nose-exclude` [does not work in Python 3](https://bitbucket.org/kgrandis/nose-exclude/issue/10/test-failures-with-python-3). We currently use `nose-exclude` to avoid testing `contrib`. To prevent `nose` from testing contrib, simply delete the module or move it out of the pysal core, so that it no longer can be called with `pysal.contrib`. _This is a temporary solution_. I think that `nose` can do file exclusion by regexp, which may fix this without using `nose-exclude`. 
-
-###Fixing for compatibility
-
-As we're aiming to keep _one_ codebase that works when converted from Python 2.7 to Python 3.4+, a good workflow is to work between the `modernize` and `python3` branches. If you add _anything_ to the 3.4 branch without putting it into the `modernize` branch, it will get lost. The `python3` branch should _only_ contain the output from the automatic conversion.
-
-So, to fix what's broken, change the `python3` code in parallel with the `modernize` code or your `master` code. Test the changes either in the interpreter by running one of the `test_*.py` files directly, or by running `nosetests` over each codebase. If what you're changing is valid in both Python 2.7 and Python 3.4, then `2to3` will not modify it.
-
-Most of the code in PySAL is valid, and is not changed by `2to3`, so fixing things in `modernize` should fix issues in the automatically-generated `python3` branch. 
-
-Don't forget to update the `python3` branch if changes to `modernize` are made. 
+from the same place you ran the `python-modernize` command. This will overwrite all changed files without making a backup, so that you can add and commit the code easily using git. From here, if you start a `python3` interpreter in the git root, you should be able to `import pysal` without it failing. _This does not mean the library works in total_.
 
 ##What's Broken?
 ###FileIO
 
-Right now, every FileIO test is passing on [Levi's branch](https://github.com/ljwolf/pysal/tree/io) except the `csvWrapper` test. The issues with packing and unpacking `struct` calls were fixed with explicit decode calls. This means we also now accidentally support UTF. Dunno how far to throw that. 
+Passing all tests in FileIO.
+
+###Nosetests
+test each testing directory separately using `nosetests3 -w ./test`, as `nosetests3` will exit out of the testing suite prematurely otherwise. Not sure why. 
+
+Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forward. 
 
 ###not FileIO
-
-waiting on fileIO
+- [x] `cg`: all pass
+- [ ] `ESDA` : errors in a few tests, many seem to be float-behavior related. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-esda)
+- [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten.
+- [ ] `network`: no tests. 
+- [x] `Inequality`: all pass
+- [ ] `Region`: many tests error out on `keyerrors`. No clue yet. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-region)
+- [x] `spatial_dynamics` : all pass
+- [ ] `spreg` : tests all fail out by failure to import pysal.
+- [ ] `weights`: tons of float conversion issues. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights)
