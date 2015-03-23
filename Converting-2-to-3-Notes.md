@@ -6,7 +6,11 @@ If this is done, we can still focus on a 2.7+ codebase and use automated convers
 
 ### Converting the Code
 
-To get this "modernized" codebase, fork the project and make a `modernize` branch. This will be where the "modernized" Python code will go.
+The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's io branch](https://github.com/ljwolf/pysal/tree/io). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `io` branch, use `mk2`. 
+
+The hard way to get this is to use `python-modernize` and `2to3` together, manually creating the branches as needed. 
+
+First:
 
 `git checkout -b modernize`
 
@@ -45,7 +49,7 @@ Don't forget to update the `python3` branch if changes to `modernize` are made.
 ##What's Broken?
 ###FileIO
 
-Right now, every FileIO test is passing on [Levi's branch](https://github.com/ljwolf/pysal) except the `csvWrapper` test. The issues with packing and unpacking `struct` calls were fixed with explicit decode calls. This means we also now accidentally support UTF. Dunno how far to throw that. 
+Right now, every FileIO test is passing on [Levi's branch](https://github.com/ljwolf/pysal/tree/io) except the `csvWrapper` test. The issues with packing and unpacking `struct` calls were fixed with explicit decode calls. This means we also now accidentally support UTF. Dunno how far to throw that. 
 
 ###not FileIO
 
