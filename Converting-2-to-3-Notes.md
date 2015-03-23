@@ -42,17 +42,11 @@ Most of the code in PySAL is valid, and is not changed by `2to3`, so fixing thin
 
 Don't forget to update the `python3` branch if changes to `modernize` are made. 
 
-###What's Broken?
+##What's Broken?
+###FileIO
 
-Currently, development has focused on Serge's `2_3` branch [here](https://github.com/sjsrey/pysal/tree/2_3). This is `pysal/pysal` with changes made that fix issues in the eventual `python3` code. We can make this branch a `pysal/pysal` branch if needed. 
+Right now, every FileIO test is passing on [Levi's branch](https://github.com/ljwolf/pysal) except the `csvWrapper` test. The issues with packing and unpacking `struct` calls were fixed with explicit decode calls. This means we also now accidentally support UTF. Dunno how far to throw that. 
 
-There seems to be issues only in `FileIO`, and only in making the existing `StringIO` idioms work with Python 3's new, stricter divisions between strings and bytes in the [io](https://docs.python.org/3/library/io.html) module. From the raw `pysal/pysal` master branch, both `shapefile.py` and `PyDbfIO.py` reading and writing are broken.
+###not FileIO
 
-Currently, the `shapefile.py` issues are fixed in the working `2_3` branch. `PyDbfIO.py` breaks (likely) because of its liberal use of `StringIO` and `struct` concepts that are not easily converted to `BytesIO` behaviors. The group working on this has investigated working on the code directly or linking in different existing  pure Python dbf readers with compatibility between 2.7 and 3:
-
-1. `dbfread`: [github](https://github.com/olemb/dbfread/), MIT license
-2. Dbf tools from `pySHP`: Starts on line 425 of their `shapefile.py` on [github](https://github.com/GeospatialPython/pyshp/blob/master/shapefile.py#L425), MIT license
-3. `dbf` : [PyPI](https://pypi.python.org/pypi/dbf/0.96.002), BSD license
-4. `pyDBF`: [PyPI](https://pypi.python.org/pypi/pyDBF/0.1), GNU GPL
-
-Alternatively, converting the current `pyDbfIO.py` behavior to use python's builtin string encode and decode features may work to get around this. At the moment, the dbf reader passes the tests in `pyDbfIO.py`, but `nosetests-3.4` still fails out [rather dramatically](https://github.com/ljwolf/pysal/blob/2_3/snot.txt).
+waiting on fileIO
