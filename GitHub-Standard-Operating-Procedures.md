@@ -42,7 +42,7 @@ On your local client proceed as follows:
  3. Make your changes. Note that before doing a pull request (below) you also want to ensure that any changes that have been accepted upstream can be integrated with any changes you are making now. So be sure to
     ```git pull upstream master``` into your working branch.
  4. When you are happy with your changes run the tests on your client
-    ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```
+    ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```.  If you also wish to run the code coverage tools instead run ```nosetests --with-coverage --cover-package=pysal```.
  5. If the tests pass you can push the branch to the PySAL repository on *your* personal GitHub account
  3. Check which files have been changed
     ```git status```
