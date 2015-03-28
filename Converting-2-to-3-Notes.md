@@ -48,5 +48,5 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [x] `Inequality`: all pass
 - [ ] `Region`: many tests error out on `keyerrors`. No clue yet. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-region)
 - [x] `spatial_dynamics` : all pass
-- [ ] `spreg` : tests all fail out by failure to import pysal.
+- [ ] `spreg` : tests all fail out by failure to import pysal. After accounting for this by running the tests manually, we find the `rook_from_shapefile` function is creating the errors, so fixing weights is critical. 
 - [ ] `weights`: tons of float conversion issues. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights)
