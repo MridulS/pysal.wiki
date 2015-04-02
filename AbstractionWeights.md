@@ -28,9 +28,11 @@ The following are tightly coupled to shapefiles
 
 Need to generalize these and add Jay's [optimizations][opt] along the way.
 
-## Public Branch
+## Public Branch and Related Code
 
 Work on this is being performed in the following branch: [wconstructor](https://github.com/pysal/pysal/tree/wconstructor)
+
+There is also work with QGIS folk to explore PySAL integration. For vector layers, [QGIS has a nice framework](http://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook/loadlayer.html#vector-layers) for mapping different provider types to a common layer. Work exploring this for contiguity builder is [here](https://github.com/sjsrey/QGIS-Processing-tools/blob/master/2.6/scripts/weights_builder.py) and can serve as a basis for the integration as well as ideas for how to interact with other systems/providers outside of QGIS.
 
 ## Resources
 
