@@ -6,7 +6,7 @@ If this is done, we can still focus on a 2.7+ codebase and use automated convers
 
 ### Converting the Code
 
-The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's io branch](https://github.com/ljwolf/pysal/tree/io). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `io` branch, use `mk2`. A good workflow is to add and commit in the `io` branch, then use `mk3` and run tests in 3. Afterwards, use `mk2` to return to the original branch with your modifications. 
+The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's py3conv branch](https://github.com/ljwolf/pysal/tree/py3conv). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `py3conv` branch, use `mk2`. A good workflow is to add and commit in the `py3conv` branch, then use `mk3` and run tests in 3. Afterwards, use `mk2` to return to the original branch with your modifications. 
 
 The hard way to get this is to use `python-modernize` and `2to3` together, manually creating the branches as needed. 
 
