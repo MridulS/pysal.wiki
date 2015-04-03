@@ -2,7 +2,7 @@
 
 ## 1.10 priorities
 
-- network enhancement (lead JL)
+- [network enhancement] (https://github.com/pysal/pysal/wiki/Network-Development) (lead JL)
 - [2-3 port](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes) (lead LW)
 - [weight construction abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights) (lead SR)
 - code review (lead DF - tentatively)
