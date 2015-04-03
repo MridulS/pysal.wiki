@@ -1,3 +1,16 @@
+# 2015-04-03
+
+## 1.10 priorities
+
+- [network enhancement] (https://github.com/pysal/pysal/wiki/Network-Development) (lead JL)
+   - df and students will start drafting test/use cases
+   - check out other modules (someone add the names)
+- [2-3 port](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes) (lead LW)
+   - target an aag sprint around this
+- [weight construction abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights) (lead SR)
+   - maybe start a contrib module to explore other possible dependencies
+   - work in master simultaneously with no additional dependencies
+
 # 2015-03-06
 
 ## 1.10 priorities
