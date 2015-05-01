@@ -1,3 +1,20 @@
+
+# 2015-05-01
+
+- network
+   - might not use scipy sparsegraph (too many restrictions)
+   - how to allocate attributes from polys to edges
+
+- 2-3 Port
+  - looking for spreg testing of the 2-3 port
+  - also need to do this in region
+  - roughly an hour's work to do this for a module
+  - convert int to float division
+  - clone from lw 2-3 conversion branch
+  - can't install python-modernize via pip
+
+
+
 # 2015-04-03
 
 ## 1.10 priorities
