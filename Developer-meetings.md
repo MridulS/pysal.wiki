@@ -13,6 +13,12 @@
   - clone from lw 2-3 conversion branch
   - *can* install python-modernize via pip
 
+- weights abstraction
+  - look into pyshp (geospatial python) 
+  - exploit geointerface
+  - bind attributes to shapes and deal with id variables more cleanly
+  - flyweight object using references to values rather than values in the json
+
 
 
 # 2015-04-03
