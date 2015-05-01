@@ -11,7 +11,7 @@
   - roughly an hour's work to do this for a module
   - convert int to float division
   - clone from lw 2-3 conversion branch
-  - can't install python-modernize via pip
+  - *can* install python-modernize via pip
 
 
 
