@@ -48,5 +48,31 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [x] `Inequality`: all pass
 - [ ] `Region`: many tests error out on `keyerrors`. No clue yet. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-region)
 - [x] `spatial_dynamics` : all pass
-- [ ] `spreg` : tests all fail out by failure to import pysal. After accounting for this by running the tests manually, we find the `rook_from_shapefile` function is creating the errors, so fixing weights is critical. 
+- [ ] `spreg` : We'll just list test by test:
+    - [x] `tests_diagnostics_*` all work
+    - [ ] `tests_error_sp.py` [fails out](https://gist.github.com/ljwolf/31c10d2f9fe7bd1f79a3 with `AssertionError` on a matrix:
+```
+         x: array([[  5.2916e+02,  -1.5783e+01,  -8.3802e+00],
+                   [ -1.5783e+01,   5.4023e-01,   2.3112e-01],
+                   [ -8.3802e+00,   2.3112e-01,   1.4498e-01]])
+         y: array([[  5.2916e+02,  -1.5783e+01,  -8.3802e+00],
+                   [ -1.5783e+01,   5.4024e-01,   2.3112e-01],
+                   [ -8.3802e+00,   2.3112e-01,   1.4498e-01]])
+```
+This matrix only varies by a single digit, so I'm not sure where the 11% mismatch is coming from. Seems harmless enough. 
+    - [x] `test_error_sp_het.py` passes
+    - [ ] `test_error_sp_het_regimes.py` fails on some float/int stuff. After fixing floor divisions, we end up failing out due to `y must be nx1 and w must be an nxn PySAL W object`. Unfortunately, this means that `pysal.lat2W(16,16)` is returning a `W` with 271 elements...
+
+```
+In [9]: pysal.lat2W(latt, latt)
+Out[9]: <pysal.weights.weights.W at 0x7fe7838816a0>
+
+In [10]: W2 = pysal.lat2W(latt, latt)
+
+In [11]: W2.n
+Out[11]: 271
+```
+
+I am currently totally perplexed. 
+    - [ ] Others to come
 - [ ] `weights`: fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). Now, "regular" builder works, but `rtree` is broken. 
