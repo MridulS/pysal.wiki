@@ -55,13 +55,12 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [ ] `test_error_sp_het_regimes.py` fails on some float/int stuff. After fixing floor divisions, we end up failing out due to `y must be nx1 and w must be an nxn PySAL W object`. Unfortunately, this means that `pysal.lat2W(16,16)` is returning a `W` with 271 elements...
 
 ```
-In [9]: pysal.lat2W(latt, latt)
-Out[9]: <pysal.weights.weights.W at 0x7fe7838816a0>
+In [8]: latt = int(np.sqrt(256))
 
-In [10]: W2 = pysal.lat2W(latt, latt)
+In [9]: W2 = pysal.lat2W(latt, latt)
 
-In [11]: W2.n
-Out[11]: 271
+In [10]: W2.n
+Out[10]: 271
 ```
 
 I am currently totally perplexed. 
