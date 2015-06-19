@@ -53,6 +53,19 @@ On your local client proceed as follows:
  5. Push your changes to your PySAL repos on GitHub
     ```git push origin bugfix```
 
+## Automated Testing w/ Travis CI
+[TravisCI](https://travis-ci.org/) is a continuous integration framework used to test our codebase automatically. The upstream repo, [pysal/pysal](https://github.com/pysal/pysal) has Travis set up [already](https://travis-ci.org/pysal/pysal). Getting travis set up for your personal fork allows you to have an automated testing framework to check if your personal changes on master are working correctly. 
+
+To setup Travis on your personal fork, first log in to Travis using your Github ID:
+
+![travis highlight](http://i.imgur.com/v9McGrA.png)
+
+Then, once that's setup, modify your branch's `.travis.yml` file to notify you when the repo gets tested. Feel free to modify the recipients to include only those people who you want to notify for your personal branch. 
+
+If you'd like to get notifications for the upstream repo, add yourself to the [upstream file](https://github.com/pysal/pysal/blob/master/.travis.yml)
+
+Once you've signed in to travis and changed your personal fork's `.travis.yml` file, you should recieve notifications and the ability to view tests on your own travis account. 
+
 ## Pull Request
 
 - After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
