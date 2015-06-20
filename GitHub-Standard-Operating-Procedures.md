@@ -69,6 +69,7 @@ Once you've signed in to travis and changed your personal fork's `.travis.yml` f
 ## Pull Request
 
 - After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
+- If the pull request is closing an issue, include a comment with ```fixes #issue_number```.  This comment will close the issue when the pull request is merged.  For more information see [here](https://github.com/blog/1506-closing-issues-via-pull-requests)
 - If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization master branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
