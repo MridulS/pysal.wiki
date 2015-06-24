@@ -1,6 +1,7 @@
 This is pulled from NetworkX as an example of how they are representing a graph:
 
->The Graph class uses a dict-of-dict-of-dict data structure.
+```python
+The Graph class uses a dict-of-dict-of-dict data structure.
     The outer dict (node_dict) holds adjacency lists keyed by node.
     The next dict (adjlist) represents the adjacency list and holds
     edge data keyed by neighbor.  The inner dict (edge_attr) represents
@@ -23,3 +24,4 @@ This is pulled from NetworkX as an example of how they are representing a graph:
         Factory function to be used to create the edge attribute
         dict which holds attrbute values keyed by attribute name.
         It should require no arguments and return a dict-like object.
+```
