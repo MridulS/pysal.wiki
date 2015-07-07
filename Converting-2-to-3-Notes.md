@@ -52,16 +52,17 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [x] `tests_diagnostics_*` all work
     - [ ] `tests_error_sp.py` [fails out](https://gist.github.com/ljwolf/31c10d2f9fe7bd1f79a3) with `AssertionError` on a matrix. The difference between the two are only due to one digit.  
     - [x] `test_error_sp_het.py` passes
-    - [ ] `test_error_sp_het_regimes.py` fails on some float/int stuff. After fixing floor divisions, we end up failing out due to `y must be nx1 and w must be an nxn PySAL W object`. Unfortunately, this means that `pysal.lat2W(16,16)` is returning a `W` with 271 elements...
+    - [x] `test_error_sp_het_regimes.py` fails on some float/int stuff.  After fixing those, we fail out `lat2W` issues, also floor division. Once floor division is used where it should be, tests pass. 
+- [ ] weights
+    - `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. 
 
-```
-In [8]: latt = int(np.sqrt(256))
 
-In [9]: W2 = pysal.lat2W(latt, latt)
 
-In [10]: W2.n
-Out[10]: 271
-```
+
+
+
+
+
 
 I am currently totally perplexed. 
 - [ ] `weights`: fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). Now, "regular" builder works, but `rtree` is broken. 
