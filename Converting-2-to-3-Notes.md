@@ -52,7 +52,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [x] `test_moran.py` works on first try
     - [ ] `test_smoothing.py` needed major floatdiv modification. After that, we [still get array comparison bugs](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-esda-test_smoothing-py). The first list comparison looks pretty severe. Something is getting added to the list. The second error is also rather severe, but at least we're in the ballpark.  
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. (*maybe* [use requests](https://gist.github.com/kennethreitz/973705) :wink:)
-- [ ] `network`: new tests need to be checked. 
+- [x] `network`: once the relative import is resolved, tests pass.
 - [x] `Inequality`: all pass
 - [ ] `Region`: given fixed components `pysal/weights`, the following holds:
     - [x] `test_components.py` works on first try
