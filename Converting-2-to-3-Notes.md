@@ -44,12 +44,12 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [x] `cg`: all pass
 - [ ] `ESDA` : errors in a few tests, many seem to be float-behavior related. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-esda)
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten.
-- [ ] `network`: no tests. 
+- [ ] `network`: new tests need to be checked. 
 - [x] `Inequality`: all pass
 - [ ] `Region`: many tests error out on `keyerrors`. No clue yet. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-region)
 - [x] `spatial_dynamics` : all pass
 - [ ] `spreg` : We'll just list test by test:
-    - diagnostics all work
+    - diagnostics: all work
     - error:
         - [x] `tests_error_sp.py` [fails out](https://gist.github.com/ljwolf/31c10d2f9fe7bd1f79a3) with `AssertionError` on a matrix. The difference between the two are only due to one elements' last digit.
         - [x] `test_error_sp_het.py` passes
@@ -79,4 +79,4 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [ ] `weights`: 
     - [X] fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). 
     - [ ] `rtree` is broken. 
-    - `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. We currently don't test lat2W in weights, but it gets tested by proxy because it's used in spreg. 
+    - [x] `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. We currently don't test lat2W in weights, but it gets tested by proxy because it's used in spreg. 
