@@ -49,20 +49,34 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [ ] `Region`: many tests error out on `keyerrors`. No clue yet. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-region)
 - [x] `spatial_dynamics` : all pass
 - [ ] `spreg` : We'll just list test by test:
-    - [x] `tests_diagnostics_*` all work
-    - [ ] `tests_error_sp.py` [fails out](https://gist.github.com/ljwolf/31c10d2f9fe7bd1f79a3) with `AssertionError` on a matrix. The difference between the two are only due to one digit.  
-    - [x] `test_error_sp_het.py` passes
-    - [x] `test_error_sp_het_regimes.py` fails on some float/int stuff.  After fixing those, we fail out `lat2W` issues, also floor division. Once floor division is used where it should be, tests pass. 
-- [ ] weights
-    - `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. 
-
-
-
-
-
-
-
-
-
-I am currently totally perplexed. 
-- [ ] `weights`: fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). Now, "regular" builder works, but `rtree` is broken. 
+    - diagnostics all work
+    - error:
+        - [x] `tests_error_sp.py` [fails out](https://gist.github.com/ljwolf/31c10d2f9fe7bd1f79a3) with `AssertionError` on a matrix. The difference between the two are only due to one elements' last digit.
+        - [x] `test_error_sp_het.py` passes
+        - [x] `test_error_sp_het_regimes.py` fails on some float/int stuff.  After fixing those, we fail out `lat2W` issues, also floor division. Once floor division is used where it should be, tests pass. 
+        - [x] `test_error_sp_het_sparse.py` works on first try.
+        - [x] `test_error_sp_hom.py` works on first try
+        - [x] `test_error_sp_hom_regimes.py` looks like same initial errors as `test_error_sp_het_regimes.py`. Fixed by swapping out for floor div on the regime test code. 
+        - [x] `test_error_sp_hom_sparse.py` works on first try
+        - [ ] `test_error_sp_regimes.py` also has float/floor errors. Once fixed, we fail out on [two assertion errors](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e), both exceedingly close to each other, but slightly larger than the others I'd consider closed.
+        - [x] `test_error_sp_sparse.py` fails out on an array comparison, but visual inspcetion reveals the arrays are the same, save one entry's ten-thousandth place decimal. So... pretty safe to say this passes in spirit
+    - ml:
+         - [ ] `test_ml_error.py` fails on an `AttributeError: can't set attribute` on line [254](https://github.com/ljwolf/pysal/blob/py3conv/pysal/spreg/ml_error.py#L254) of `ml_error.` No obvious fix.
+         - [ ] `test_ml_error_regimes.py` has same regime problems as above. Once fixed, it has attribute errors like ml error
+         - [ ] `test_ml_lag.py` has the same error as `ml_error`, just occurring in `ml_lag`. 
+         - [ ] `test_ml_lag_regimes.py` has same error as `ml_lag`, just occuring in `ml_lag_regimes`
+    - ols:
+         - [ ] `test_ols.py` has `ml_error`-like attribute errors
+         - [ ] `test_ols_regimes.py` also
+         - [x] `test_ols_sparse.py` works on first try
+    - `test_probit.py` has same attribute errors
+    - twosls:
+        - [ ] `test_twosls.py` attribute errors all over the place
+        - [ ] `test_twosls_regimes.py` has both attribute errors and float-floor errors
+        - [ ] `test_twosls_sp.py` fails on attribute errors
+        - [ ] `test_twosls_sp_regimes.py` fails like plain `twosls_regimes.py`. 
+        - [ ] `test_twosls_sp_sparse.py` fails on attribute errors. 
+- [ ] `weights`: 
+    - [X] fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). 
+    - [ ] `rtree` is broken. 
+    - `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. We currently don't test lat2W in weights, but it gets tested by proxy because it's used in spreg. 
