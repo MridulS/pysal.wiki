@@ -42,7 +42,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 
 ###not FileIO
 - [x] `cg`: all pass
-- [ ] `ESDA` : errors in a few tests, many seem to be float-behavior related. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-esda)
+- [ ] `ESDA` : Errors now are only showing in smoothing, with changes made to weights.
     - [x] `test_gamma.py` works on first try
     - [x] `test_geary.py` works on first try
     - [x] `test_getisord.py` works on first try
