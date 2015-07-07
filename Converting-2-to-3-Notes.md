@@ -33,7 +33,7 @@ from the same place you ran the `python-modernize` command. This will overwrite 
 ##What's Broken?
 ###FileIO
 
-Passing all tests in FileIO.
+Passing all tests now in FileIO.
 
 ###Nosetests
 test each testing directory separately using `nosetests3 -w ./test`, as `nosetests3` will exit out of the testing suite prematurely otherwise. Not sure why. 
@@ -43,6 +43,14 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 ###not FileIO
 - [x] `cg`: all pass
 - [ ] `ESDA` : errors in a few tests, many seem to be float-behavior related. [(tests)](https://gist.github.com/ljwolf/4110c820f96ace352429#file-esda)
+    - [x] `test_gamma.py` works on first try
+    - [x] `test_geary.py` works on first try
+    - [x] `test_getisord.py` works on first try
+    - [x] `test_join_counts.py` works on first try
+    - [x] `test_mapclassify.py` has a deprecation warning, but works on first try. 
+    - [x] `test_mixture_smoothing.py` works on first try
+    - [x] `test_moran.py` works on first try
+    - [ ] `test_smoothing.py` has a float-line error in line 157 of `esda/smoothing.py` as well as large array match errors in spatial filtering and assuncao rate.
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten.
 - [ ] `network`: new tests need to be checked. 
 - [x] `Inequality`: all pass
