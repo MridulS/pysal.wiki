@@ -50,7 +50,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [x] `test_mapclassify.py` has a deprecation warning, but works on first try. 
     - [x] `test_mixture_smoothing.py` works on first try
     - [x] `test_moran.py` works on first try
-    - [ ] `test_smoothing.py` has a float-line error in line 157 of `esda/smoothing.py` as well as large array match errors in spatial filtering and assuncao rate.
+    - [ ] `test_smoothing.py` needed major floatdiv modification. After that, we [still get array comparison bugs](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-esda-test_smoothing-py). The first list comparison looks pretty severe. Something is getting added to the list. The second error is also rather severe, but at least we're in the ballpark.  
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. (*maybe* [use requests](https://gist.github.com/kennethreitz/973705) :wink:)
 - [ ] `network`: new tests need to be checked. 
 - [x] `Inequality`: all pass
