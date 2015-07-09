@@ -54,7 +54,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. (*maybe* [use requests](https://gist.github.com/kennethreitz/973705) :wink:)
 - [x] `network`: once the relative import is resolved, tests pass.
 - [x] `Inequality`: all pass
-- [ ] `Region`: given fixed components `pysal/weights`, the following holds:
+- [x] `Region`: given fixed components `pysal/weights`, the following holds:
     - [x] `test_components.py` works on first try
     - [x] `test_maxp.py`: [assertion errors in all tests](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-region-test_maxp-py). @dfolch & @ljwolf fixed. 
     - [x] `test_randomregion.py`: works on first try
