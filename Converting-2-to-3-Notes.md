@@ -56,7 +56,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [x] `Inequality`: all pass
 - [ ] `Region`: given fixed components `pysal/weights`, the following holds:
     - [x] `test_components.py` works on first try
-    - [ ] `test_maxp.py`: very wrong. [assertion errors in all tests](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-region-test_maxp-py). 
+    - [x] `test_maxp.py`: [assertion errors in all tests](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-region-test_maxp-py). @dfolch & @ljwolf fixed. 
     - [x] `test_randomregion.py`: works on first try
 - [x] `spatial_dynamics` : all pass
 - [ ] `spreg` : We'll just list test by test:
