@@ -6,29 +6,17 @@ If this is done, we can still focus on a 2.7+ codebase and use automated convers
 
 ### Converting the Code
 
-The easy way to get the current working version of the 2to3 conversion branch is to clone [Levi's py3conv branch](https://github.com/ljwolf/pysal/tree/py3conv). To run Pysal in Python3, make sure you have `python-modernize` and `2to3` installed, then run the `mk3` script. For developers, note that this script will make a new `2to3` branch with the converted code, forcibly deleting any `2to3` branch. To recover the state of the `py3conv` branch, use `mk2`. A good workflow is to add and commit in the `py3conv` branch, then use `mk3` and run tests in 3. Afterwards, use `mk2` to return to the original branch with your modifications. 
+Clone [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. This will give you two scripts in the git root, `mk2` and `mk3`. The standard workflow is:
 
-The hard way to get this is to use `python-modernize` and `2to3` together, manually creating the branches as needed. 
+1. make changes in your personal `py3conv` branch. 
+2. `git add` the file you change and `git commit` the file. 
+3. use `mk3` to convert the file into python3. 
+    - all this script does is create a temporary branch, `2to3`, where the output of the automated 2to3 changes go. 
+    - the key to remember is that this branch, `2to3` **is ephemeral** and will be **rewritten every time `2to3` is run!**
+4. test in python3, either using `nosetests-3.4` or `python3` and run the actual `test_*.py` file. 
+5. to get back to your committed changes in the python2 branch, run `mk2`.
 
-First:
-
-`git checkout -b modernize`
-
-Then, use [python-modernize](https://github.com/mitsuhiko/python-modernize) to convert PySAL into something with consistent 2.7 idioms. This may break compatibility with Python 2.5 and below. Once you have `python-modernize`  installed and in your `$PATH`, use the command:
-
- `python-modernize -nw --future-unicode ./pysal` 
-
-in the root of the git directory to convert all the code within the module to modern Python 2.7 idioms. This command will overwrite all files that change without making backups. In addition, this replaces ambiguous unicode strings with Python 2.7's native compatibility package, `__future__`. This does _NOT_ convert `FileIO`'s use of `io.StringIO` and the `struct` module being used where `BytesIO` may be the more natural Python 2.7 idiom. This code is also still valid Python 2.7 code. 
-
-Then, make _another_ branch where the final valid Python 3 code will go. Call it `python3` or `2to3` or whatever you like. The important point is to avoid mixing the modernized 2.7 code with 3 code. 
-
-`git checkout -b python3`
-
-Then, use the standard `2to3` Python module to convert the now-modernized PySAL base to Python 3 using the function call 
-
-`2to3 -nw ./pysal`
-
-from the same place you ran the `python-modernize` command. This will overwrite all changed files without making a backup, so that you can add and commit the code easily using git. From here, if you start a `python3` interpreter in the git root, you should be able to `import pysal` without it failing. _This does not mean the library works in total_.
+The `mk2` and `mk3` scrips are <4 lines long. `mk2` is only `git checkout py3conv && git stash`. `mk3` remakes the `2to3` branch and dumps the converted code into it. 
 
 ##What's Broken?
 ###FileIO
@@ -42,7 +30,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 
 ###not FileIO
 - [x] `cg`: all pass
-- [ ] `ESDA` : Errors now are only showing in smoothing, with changes made to weights.
+- [x] `ESDA` : Errors now are only showing in smoothing, with changes made to weights.
     - [x] `test_gamma.py` works on first try
     - [x] `test_geary.py` works on first try
     - [x] `test_getisord.py` works on first try
@@ -50,7 +38,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [x] `test_mapclassify.py` has a deprecation warning, but works on first try. 
     - [x] `test_mixture_smoothing.py` works on first try
     - [x] `test_moran.py` works on first try
-    - [ ] `test_smoothing.py` needed major floatdiv modification. After that, we [still get array comparison bugs](https://gist.github.com/ljwolf/8d28eb6a81a707b5cf6e#file-esda-test_smoothing-py). The first list comparison looks pretty severe. Something is getting added to the list. The second error is also rather severe, but at least we're in the ballpark.  
+    - [x] `test_smoothing.py` needed major floatdiv modification. After the [assuncao rate bugfix merged] (https://github.com/pysal/pysal/pull/657) to master, this is complete. 
 - [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. (*maybe* [use requests](https://gist.github.com/kennethreitz/973705) :wink:)
 - [x] `network`: once the relative import is resolved, tests pass.
 - [x] `Inequality`: all pass
