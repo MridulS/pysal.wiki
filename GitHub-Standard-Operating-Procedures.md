@@ -33,7 +33,7 @@ On your local client proceed as follows:
  1. Add an upstream remote repository pointing to the PySAL organization repos
     ```git remote add upstream https://github.com/pysal/pysal.git```  
  2. Pull from upstream to get the latest master
-    ```git pull upstream master```
+    ```git pull --rebase upstream master```
  1. Create a branch on your client
     ```git branch bugfix```
     where ```bugfix``` is the name you want to use for the branch.
