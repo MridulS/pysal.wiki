@@ -41,7 +41,7 @@ This change looks very obvious in your `./.git/config` file. An example file cou
 Then, as an example, to create a branch and fetch a current copy of Serge's `network` branch (rather than one from yourself or from upstream) you would simply use:
 ```
 git checkout -b serge_network
-git pull serge network
+git pull --rebase serge network
 ```
 This way, you can always be sure to grab current versions of working code while maintaining the same centralized PySAL repo. This has no risk to the organization or to other developers because you've explicitly disabled push rights to all repositories but your own!
 
