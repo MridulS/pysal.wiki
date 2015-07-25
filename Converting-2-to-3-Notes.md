@@ -78,7 +78,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
 - [ ] `weights`: 
     - [X] fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). 
     - [x] `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. We currently don't test lat2W in weights, but it gets tested by proxy because it's used in `spreg`. Should probably also sanity check the hexagonal lattice generator. 
-    - [ ] `test_Distance` fails out on what looks to be an issue with using lists where we should be using sets, so the [results are identical, but they're not correctly ordered](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_distance-py).
-    - [ ] `test_user` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_user-py) in what looks like the exact same error & numbers from `test_Distance`. 
-    - [ ] `test_weights` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_weights-py) and I don't understand why yet, but I think it's more lists v. sets. 
-    - [ ] `test_Wsets` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_wsets-py) on lists v. sets
+    - [x] `test_Distance` fails out on using lists where we should be using sets, so the [results are identical, but they're not correctly ordered](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_distance-py). They [correspond by index to the correct neighbors](https://0x0.st/sb7.png). Tests need to be rewritten here. 
+    - [x] `test_user` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_user-py) in what looks like the exact same error & numbers from `test_Distance`. Tests need to be rewritten here. 
+    - [x] `test_weights` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_weights-py) also in the fact we're comparing against lists. The *set* of neighbors [would be fine](https://0x0.st/sbh.png). Tests need to be rewritten. 
+    - [x] `test_Wsets` [fails out](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_wsets-py) on lists v. sets. Tests need to be rewritten
