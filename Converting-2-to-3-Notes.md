@@ -27,9 +27,12 @@ Currently, all tests are passing in python 2.7 and 3.4.
 ###Continuous integration
 test each testing directory separately using `nosetests3 -w ./test`, as `nosetests3` will exit out of the testing suite prematurely otherwise. Not sure why. 
 
-Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forward. 
+**MUST** figure out how to configure `.travis.yml` to test 3.4 and 2.7, while converting 3.4 inline. 
 
-###not FileIO
+###Potential for ship-one codebase
+If we want, we can investigate the use of `__future__` and `six` to make the codebase work in both 3 and 2 without conversion. Right now, this is a far-off goal. 
+
+### Full Development notes:
 - [x] `cg`: all pass
 - [x] `core`: By far the hardest fixes are here, thanks to changes in Python3's string model. 
 - [x] `ESDA` : Errors now are only showing in smoothing, with changes made to weights.
