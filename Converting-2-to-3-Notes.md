@@ -1,8 +1,10 @@
 # PySAL Python 2.7 -> PySAL Python 3.4+
 
-In order to have Python 2.7 and Python 3.4+ compliant code, we need to convert the PySAL code upwards from a "modern" Python 2.7 codebase. Since some constructs in PySAL (like `FileIO`) started before Python 2.7 was out, we need to have a solid, effective PySAL written in solid 2.7 idioms before we can convert it using automated conversion tools like `2to3` that target Python 2.7 as the base version.  
+In order to have Python 2.7 and Python 3.4+ compliant code, some compatibility changes need to be made in the Python 2.7 code. We plan to maintain *at least* a Python 2.7 release, which gets automatically converted into Python 3.4 at install time. 
 
-If this is done, we can still focus on a 2.7+ code base and use automated conversion to gain Python 3 compatibility.
+Once done, we can still focus on a 2.7+ code base and use automated conversion to keep Python 3.4 compatibility. Since any CI framework can test multiple versions of the library, we can keep valid tests for both versions simultaneously with little effort. 
+
+In fact, you probably write code that is very close to python 3-compliant already. 
 
 Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
 
@@ -22,7 +24,7 @@ The `mk2` and `mk3` scrips are <4 lines long. `mk2` is only `git checkout py3con
 
 ##What's Broken?
 
-Currently, all tests are passing in python 2.7 and 3.4.
+Currently, all tests are passing in python 2.7 and 3.4!
 
 ###Continuous integration
 test each testing directory separately using `nosetests3 -w ./test`, as `nosetests3` will exit out of the testing suite prematurely otherwise. Not sure why. 
