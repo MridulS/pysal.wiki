@@ -75,7 +75,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
         - [x] `test_twosls_sp.py` failed on attribute errors. see `twosls` for answer. now passes. 
         - [x] `test_twosls_sp_regimes.py` failed like plain `twosls_regimes.py`. now passes.
         - [x] `test_twosls_sp_sparse.py` failed on attribute errors. now passes.
-- [ ] `weights`: 
+- [x] `weights`: 
     - [X] fixed the simple float conversion issues in [tests](https://gist.github.com/ljwolf/4110c820f96ace352429#file-weights). 
     - [x] `lat2W` was using float div rather than floor div, fixing that makes `lat2W` work correctly. We currently don't test lat2W in weights, but it gets tested by proxy because it's used in `spreg`. Should probably also sanity check the hexagonal lattice generator. 
     - [x] `test_Distance` fails out on using lists where we should be using sets, so the [results are identical, but they're not correctly ordered](https://gist.github.com/ljwolf/06e7093f6993cf6aa1b8#file-test_distance-py). They [correspond by index to the correct neighbors](https://0x0.st/sb7.png). Tests rewritten here using dictionaries of the form: `{id:{neighbor_id:weight}}`, which can be changed in the future to construct a numpy array for allclose comparisons. 
