@@ -2,7 +2,9 @@
 
 In order to have Python 2.7 and Python 3.4+ compliant code, we need to convert the PySAL code upwards from a "modern" Python 2.7 codebase. Since some constructs in PySAL (like `FileIO`) started before Python 2.7 was out, we need to have a solid, effective PySAL written in solid 2.7 idioms before we can convert it using automated conversion tools like `2to3` that target Python 2.7 as the base version.  
 
-If this is done, we can still focus on a 2.7+ codebase and use automated conversion to gain Python 3 compatibility.  
+If this is done, we can still focus on a 2.7+ code base and use automated conversion to gain Python 3 compatibility.
+
+Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
 
 ### Converting the Code
 
@@ -19,17 +21,17 @@ Clone [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. T
 The `mk2` and `mk3` scrips are <4 lines long. `mk2` is only `git checkout py3conv && git stash`. `mk3` remakes the `2to3` branch and dumps the converted code into it. 
 
 ##What's Broken?
-###FileIO
 
-Passing all tests now in FileIO.
+Currently, all tests are passing in python 2.7 and 3.4.
 
-###Nosetests
+###Continuous integration
 test each testing directory separately using `nosetests3 -w ./test`, as `nosetests3` will exit out of the testing suite prematurely otherwise. Not sure why. 
 
 Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forward. 
 
 ###not FileIO
 - [x] `cg`: all pass
+- [x] `core`: By far the hardest fixes are here, thanks to changes in Python3's string model. 
 - [x] `ESDA` : Errors now are only showing in smoothing, with changes made to weights.
     - [x] `test_gamma.py` works on first try
     - [x] `test_geary.py` works on first try
