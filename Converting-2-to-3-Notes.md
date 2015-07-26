@@ -39,7 +39,7 @@ Also, configuring the `.travis.yml` to test python3 and 2.7 is a must going forw
     - [x] `test_mixture_smoothing.py` works on first try
     - [x] `test_moran.py` works on first try
     - [x] `test_smoothing.py` needed major floatdiv modification. After the [assuncao rate bugfix merged] (https://github.com/pysal/pysal/pull/657) to master, this is complete. 
-- [ ] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. (*maybe* [use requests](https://gist.github.com/kennethreitz/973705) :wink:)
+- [x] `meta` : no tests. But, we know it's use of `urllib2` will need to be rewritten. I've tried using `six`'s `urllib` in place of where we used `urllib2` [as recommended](http://python-future.org/compatible_idioms.html#urllib-module).
 - [x] `network`: once the relative import is resolved, tests pass.
 - [x] `Inequality`: all pass
 - [x] `Region`: given fixed components `pysal/weights`, the following holds:
