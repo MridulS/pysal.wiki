@@ -13,7 +13,7 @@ release of PySAL, brings the following key enhancements:
 
  * Optimized snapping of points to network
 
-### Contrib opendata
+### Open Data module (`contrib.opendata`)
 
  * Tools for extracting information through Google Places API
 
