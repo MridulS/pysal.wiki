@@ -22,20 +22,20 @@ release of PySAL, brings the following key enhancements:
  * LISA scatter plot and maps
  * enhanced folium support
 
-### Contib pdutils
+### Pandas utilities (`contrib.pdutils`)
 
- * new module with utilities for interfacing with  database files 
+ * New module with utilities for interfacing with `pandas.DataFrame` objects and database files 
 
-### Contrib spint
+### Spatial interaction models (`contrib.spint`)
  
 * spatial interaction modeling package
 
-### Examples
+### Examples (`examples`)
 
 * new methods to expose and explore built in example datasets
 
 
-among the [334 commits and bug fixes since the last release](https://github.com/pysal/pysal/blob/5f94f1ab35959b1fce206fe90c279fc851e7f447/CHANGELOG.txt), 6 months ago.
+Among the [334 commits and bug fixes since the last release](https://github.com/pysal/pysal/blob/5f94f1ab35959b1fce206fe90c279fc851e7f447/CHANGELOG.txt), 6 months ago.
 
 
 ## PySAL modules
