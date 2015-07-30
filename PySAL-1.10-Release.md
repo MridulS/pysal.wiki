@@ -5,32 +5,32 @@ PySAL 1.10, the eleventh official
 release of PySAL, brings the following key enhancements:
 
 
-### Inequality (`inequality`)
+### Inequality ([`inequality`](https://github.com/pysal/pysal/tree/master/pysal/inequality))
 
  * Isolation and Theil indices added
 
-### Network (`network`)
+### Network ([`network`](https://github.com/pysal/pysal/tree/master/pysal/network))
 
  * Optimized snapping of points to network
 
-### Open Data module (`contrib.opendata`)
+### Open Data module ([`contrib.opendata`](https://github.com/pysal/pysal/tree/master/pysal/contrib/opendata))
 
  * Tools for extracting information through Google Places API
 
-### Visualization (`contrib.viz`)
+### Visualization ([`contrib.viz`](https://github.com/pysal/pysal/tree/master/pysal/contrib/viz))
 
  * LISA scatter plot and maps
  * enhanced folium support
 
-### Pandas utilities (`contrib.pdutils`)
+### Pandas utilities ([`contrib.pdutilities`](https://github.com/pysal/pysal/tree/master/pysal/contrib/pdutilities))
 
  * New module with utilities for interfacing with `pandas.DataFrame` objects and database files 
 
-### Spatial interaction models (`contrib.spint`)
+### Spatial interaction models ([`contrib.spint`](https://github.com/pysal/pysal/tree/master/pysal/contrib/spint))
  
 * spatial interaction modeling package
 
-### Examples (`examples`)
+### Examples ([`examples`](https://github.com/pysal/pysal/tree/master/pysal/examples))
 
 * new methods to expose and explore built in example datasets
 
