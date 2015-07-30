@@ -11,7 +11,7 @@ release of PySAL, brings the following key enhancements:
 
 ### Network ([`network`](https://github.com/pysal/pysal/tree/master/pysal/network))
 
- * Optimized snapping of points to network ([exam](https://github.com/pysal/pysal/blob/master/pysal/network/NewHaven.ipynb)-[ple](https://github.com/pysal/pysal/blob/master/pysal/network/Network%20Usage.ipynb))
+ * Optimized snapping of points to network ([exam](https://github.com/pysal/pysal/blob/master/pysal/network/NewHaven.ipynb)-[ples](https://github.com/pysal/pysal/blob/master/pysal/network/Network%20Usage.ipynb))
 
 ### Open Data module ([`contrib.opendata`](https://github.com/pysal/pysal/tree/master/pysal/contrib/opendata))
 
