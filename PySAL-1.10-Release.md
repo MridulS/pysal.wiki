@@ -5,11 +5,11 @@ PySAL 1.10, the eleventh official
 release of PySAL, brings the following key enhancements:
 
 
-### Inequality (inequality)
+### Inequality (`inequality`)
 
  * Isolation and Theil indices added
 
-### Network (network)
+### Network (`network`)
 
  * Optimized snapping of points to network
 
@@ -17,7 +17,7 @@ release of PySAL, brings the following key enhancements:
 
  * Tools for extracting information through Google Places API
 
-### Contrib viz
+### Visualization (`contrib.viz`)
 
  * LISA scatter plot and maps
  * enhanced folium support
