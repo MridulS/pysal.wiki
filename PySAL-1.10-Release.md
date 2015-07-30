@@ -19,7 +19,7 @@ release of PySAL, brings the following key enhancements:
 
 ### Visualization ([`contrib.viz`](https://github.com/pysal/pysal/tree/master/pysal/contrib/viz))
 
- * LISA scatter plot and maps
+ * LISA scatter plot and maps ([example](http://nbviewer.ipython.org/urls/gist.githubusercontent.com/darribas/657e0568df7a63362762/raw/pysal_lisa_maps.ipynb))
  * enhanced folium support
 
 ### Pandas utilities ([`contrib.pdutilities`](https://github.com/pysal/pysal/tree/master/pysal/contrib/pdutilities))
