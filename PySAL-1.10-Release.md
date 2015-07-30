@@ -35,7 +35,7 @@ release of PySAL, brings the following key enhancements:
 * new methods to expose and explore built in example datasets
 
 
-among the 334 commits and bug fixes since the last release, 6 months ago.
+among the [334 commits and bug fixes since the last release](https://github.com/pysal/pysal/blob/5f94f1ab35959b1fce206fe90c279fc851e7f447/CHANGELOG.txt), 6 months ago.
 
 
 ## PySAL modules
