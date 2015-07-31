@@ -6,7 +6,15 @@ Once done, we can still focus on a 2.7+ code base and use automated conversion t
 
 In fact, you probably write code that is very close to python 3-compliant already. 
 
+#Where are we now?
+
 Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
+
+For Travis, the build works on 2.7, but I can't figure out how to get it to [build correctly on Python 3](https://travis-ci.org/ljwolf/pysal/jobs/73504955). It's missing `pysal.py`, and I'm not sure how or why setuptools are looking for that file. 
+
+## Working on the Port
+
+Since tests are passing, this is probably less urgent. But, if you'd like to validate, here's how to get a copy of PySAL working in Python 3. 
 
 ### Converting the Code
 
@@ -33,6 +41,8 @@ test each testing directory separately using `nosetests3 -w ./test`, as `nosetes
 
 ###Potential for ship-one codebase
 If we want, we can investigate the use of `__future__` and `six` to make the codebase work in both 3 and 2 without conversion. Right now, this is a far-off goal. 
+
+- - - - - - - 
 
 ### Full Development notes:
 - [x] `cg`: all pass
