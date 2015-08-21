@@ -1,3 +1,27 @@
+# 2015-08-14(ish)
+
+- Blue Sky for next cycle:
+    - Soft dependency structure
+    - Weights from GeoJSON/GeoInterface
+    - 2 to 3
+    - others???
+- 2to3 port
+    - tests pass in both now, but need to kick the tires
+    - merge upstream when ready?
+    - long-term development questions: develop in 2.7 always? or switch to 3 and port backwards?
+    - Most people are writing python3-ready code anyway
+- Soft dependency
+    - Would enable interop with Fiona, Statsmodels, Viz (seaborn + mpl + cartopy + ...), Pandas, patsy
+    - Need to come up with structure for this (module like `pysal.core.check`?)
+    - Core experience should be compatible with numpy-only systems.
+    - (LJW) computations should take numpy, return numpy. Interfaces should take input and return same type in output (if possible)
+- Weights from GeoJSON/GeoInterface
+    - like an extension of older pysal/shapely interface shim
+    - gives us nice interplay with geopandas
+- Developer practices
+    - projects in coming cycle should have *one* fork where the commits "live" 
+    - i.e. Serge working on [wconstructor](https://github.com/sjsrey/pysal/tree/wconstructor), makes a branch on his fork. All contributions go to his fork. He keeps it level with `upstream/master` and submits a PR when ready.
+    - people need to `git remote add ` more developers' forks to make this work
 
 # 2015-05-01
 
