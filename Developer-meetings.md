@@ -1,3 +1,12 @@
+# 2015-09
+
+- Whole-library development conversations
+    - Soft dependency structure and implementation
+    - Relative tolerance levels for testing all over library
+    - Who/When do we merge 2 to 3
+    - Alternative release models (repurposing code freeze, rolling release + stable pegs)
+- Windows builds
+
 # 2015-08-14(ish)
 
 - Blue Sky for next cycle:
