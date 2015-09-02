@@ -6,6 +6,7 @@
     - Who/When do we merge 2 to 3
     - Alternative release models (repurposing code freeze, rolling release + stable pegs)
 - Windows builds
+- 1.11 development priorities
 
 # 2015-08-14(ish)
 
