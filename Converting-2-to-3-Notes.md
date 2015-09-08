@@ -8,7 +8,9 @@ In fact, you probably write code that is very close to python 3-compliant alread
 
 #Where are we now?
 
-Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
+Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv_cleaning](https://github.com/ljwolf/pysal/tree/py3conv_cleaning) branch. `py3conv_cleaning` is the current version of the python3-ready code. That branch has been cleaned up for merging to `pysal/master`. 
+ 
+ **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
 
 For Travis, the build works on 2.7, but I can't figure out how to get it to [build correctly on Python 3](https://travis-ci.org/ljwolf/pysal/jobs/73504955). It's missing `pysal.py`, and I'm not sure how or why setuptools are looking for that file. 
 
@@ -18,7 +20,7 @@ Since tests are passing, this is probably less urgent. But, if you'd like to val
 
 ### Converting the Code
 
-Clone [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. This will give you two scripts in the git root, `mk2` and `mk3`. The standard workflow is:
+Clone [ljwolf's py3conv_cleaning](https://github.com/ljwolf/pysal/tree/py3conv_cleaning) branch. This will give you two scripts in the git root, `mk2` and `mk3`. The standard workflow is:
 
 1. make changes in your personal `py3conv` branch. 
 2. `git add` the file you change and `git commit` the file. 
@@ -28,7 +30,7 @@ Clone [ljwolf's py3conv](https://github.com/ljwolf/pysal/tree/py3conv) branch. T
 4. test in python3, either using `nosetests-3.4` or `python3` and run the actual `test_*.py` file. 
 5. to get back to your committed changes in the python2 branch, run `mk2`.
 
-The `mk2` and `mk3` scrips are <4 lines long. `mk2` is only `git checkout py3conv && git stash`. `mk3` remakes the `2to3` branch and dumps the converted code into it. 
+The `mk2` and `mk3` scrips are <4 lines long. `mk2` is only `git checkout py3conv_cleaning && git stash`. `mk3` remakes the `2to3` branch and dumps the converted code into it. 
 
 ##What's Broken?
 
