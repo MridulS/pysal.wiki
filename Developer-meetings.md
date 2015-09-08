@@ -1,4 +1,4 @@
-# 2015-09
+# 2015-09-11
 
 - Whole-library development conversations
     - Soft dependency structure and implementation
