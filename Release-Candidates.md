@@ -1,5 +1,9 @@
-This is where release candidate branches go. To get something flagged as "release candidate," as a potential merge to the `dev` branch of pysal, make sure to put some information about the branch here. 
+This is where we keep information on the branches that hope to get merged in a development cycle. 
 
+To get something flagged for release, add your work to this page so that other developers know!
+
+1.11
+------
 - [Python3 Compactibility project](https://github.com/sjsrey/pysal/tree/py3merge)
 - [wconstructor](https://github.com/sjsrey/pysal/tree/wconstructor)
 - [fileIO plugins](https://github.com/jlaura/pysal/tree/fileio)
