@@ -8,4 +8,4 @@ To get something flagged for release, add your work to this page so that other d
 - [wconstructor](https://github.com/sjsrey/pysal/tree/wconstructor)
 - [fileIO plugins](https://github.com/jlaura/pysal/tree/fileio)
 - [allclose testing revamp](https://github.com/ljwolf/pysal/tree/allcloser)
-- [+shp and W in pdutilities contrib module (pandas dep)](https://github.com/ljwolf/pysal/tree/geodf-io)
+- [shp and W in pdutilities contrib module (pandas dep)](https://github.com/ljwolf/pysal/tree/geodf-io)
