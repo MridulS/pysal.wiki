@@ -10,6 +10,8 @@ In fact, you probably write code that is very close to python 3-compliant alread
 
 Currently, all tests are passing in python 2.7 and python 3.4 from [ljwolf's py3conv_cleaning](https://github.com/ljwolf/pysal/tree/py3conv_cleaning) branch. `py3conv_cleaning` is the current version of the python3-ready code. That branch has been cleaned up for merging to `pysal/master`. 
  
+The branch [sjsrey py3merge](https://github.com/sjsrey/pysal/tree/py3merge) has merged these changes and is [passing](https://travis-ci.org/sjsrey/pysal/builds/79380263). It has also been updated to track our [dev](https://github.com/pysal/pysal/tree/dev) branch. 
+
  **This does not mean it is release-ready.** Distribution and more rigorous testing are warranted. 
 
 For Travis, the build works on 2.7, but I can't figure out how to get it to [build correctly on Python 3](https://travis-ci.org/ljwolf/pysal/jobs/73504955). It's missing `pysal.py`, and I'm not sure how or why setuptools are looking for that file. 
