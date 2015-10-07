@@ -46,6 +46,25 @@ test each testing directory separately using `nosetests3 -w ./test`, as `nosetes
 ###Potential for ship-one codebase
 If we want, we can investigate the use of `__future__` and `six` to make the codebase work in both 3 and 2 without conversion. Right now, this is a far-off goal. 
 
+According to [this guidance](https://docs.python.org/3.2/howto/pyporting.html) if we want to ship one code base, assuming it is coded in a forward-3-compatible style, the setup script can be modified so that either [distutils](https://docs.python.org/3.2/library/distutils.html#module-distutils) or [Distribute](http://packages.python.org/distribute/) run [2to3](http://docs.python.org/py3k/library/2to3.html) for us:
+
+```
+try:  # Python 3
+  from distutils.command.build_py import build_py_2to3 as build_py
+except ImportError:  # Python 2
+  from distutils.command.build_py import build_py
+
+setup(cmdclass = {'build_py': build_py},
+  # ...
+)
+```
+using Distribute:
+```
+setup(use_2to3=True,
+  # ...
+)
+```
+
 - - - - - - - 
 
 ### Full Development notes:
