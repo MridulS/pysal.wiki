@@ -1,5 +1,7 @@
 # Abstraction of W Construction
 
+**Note that as of 2015-10-07, this branch is on hold so that work on the [2-3 port](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes) can be moved forward.**
+
 ## Motivation
 
 Currently we are writing specific handlers for each new type of weight input we want to support. The logic here is that the handler has to get to the point were the neighbor dictionary and associated weight dictionary are constructed from the data in the input file.
