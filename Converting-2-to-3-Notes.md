@@ -1,5 +1,7 @@
 # PySAL Python 2.7 -> PySAL Python 3.4+
 
+**NOTE: This has been completed with [PySAL 1.11.0](https://github.com/pysal/pysal/releases/tag/v1.11.0)**
+
 In order to have Python 2.7 and Python 3.4+ compliant code, some compatibility changes need to be made in the Python 2.7 code. We plan to maintain *at least* a Python 2.7 release, which gets automatically converted into Python 3.4 at install time. 
 
 Once done, we can still focus on a 2.7+ code base and use automated conversion to keep Python 3.4 compatibility. Since any CI framework can test multiple versions of the library, we can keep valid tests for both versions simultaneously with little effort. 
