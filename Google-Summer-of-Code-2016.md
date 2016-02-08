@@ -154,6 +154,8 @@ Specific activities for include:
     * spatial join
     * spatial groupby
 
+Difficulty level: **advanced**
+
 ### Geovisualization Module
 
 PySAL was originally conceived as a library implementing advances spatial
@@ -178,14 +180,23 @@ Specific activities for the viz project include:
 - Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3) 
 
 
-### Regionalization
+Difficulty level: **intermediate**
 
-- additional algos
-- enhance clusterpy contrib
 
 ### Space-Time Analytics and Visualization
 
-- stars nsf component
+The package [Space-Time Analysis of Regional Systems (STARS)](https://github.com/sjsrey/stars) served as one of the motivations for PySAL as many of the space-time analytical methods from STARS formed the beginnings of the spatial-dynamics module of PySAL. STARS development was put on hold so that efforts could be concentrated on the growth of PySAL. The plan has always been to return to STARS and rebuild a new version by replacing the internal computational modules with the enhanced versions in PySAL.
+
+This effort will align with a recent [NSF project](http://sjsrey.github.io/pages/research.html) to build a new version of STARS that uses PySAL as its main dependency. This will be in the same spirit as the approach used to build the [GeoDaSpace](https://geodacenter.asu.edu/geodaspaceimg) project that wraps key functionality from the [spreg](http://pysal.readthedocs.org/en/latest/library/spreg/index.html) module in PySAL with a user friendly interface.
+
+Specific activities:
+
+- Refactor core analytical functionality of STARS to use PySAL.spatial_dynamics (and related modules)
+- Explore alternative visualization toolkits for that update the current visualization capabilities of STARS
+- Redesign space-time data structures of STARS with a possible upstream push back to PySAL
+
+
+Difficulty level: **intermediate**
 
 ### PySAL Documentation/Educational Materials
 
