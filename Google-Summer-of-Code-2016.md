@@ -49,9 +49,9 @@ of the following topics are relatively high on our priority list.
 Our priority list is flexible, and it is important that the topic
 matches the interest and background of the student.
 
-To add or edit projects, please edit this {page here through}{Add Link to Page}
+To add or edit projects, please edit this page on
 GitHub by making pull requests. When considering the following projects,
-donâ€™t be put off by the knowledge prerequisites -- you donâ€™t need to be an
+don't be put off by the knowledge prerequisites -- you don't need to be an
 expert, and there is some scope for research and learning within the GSoC
 period. However, familiarity with and interest in the subject area and
 involved technologies will be helpful!
@@ -86,15 +86,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-### Geostatistical Analysis Module
 
-- spatial interpolation
-- variograms and covariograms
-- kriging
-
-### Geographically Weighted Regression
-
-- taylor
 
 ### Spatial Interaction Modeling
 
