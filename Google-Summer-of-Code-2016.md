@@ -267,3 +267,16 @@ Mentoring Organizations, such as [Julia](http://julialang.org) and
 
 \* Note: spatstat is licenced under the Gnu GPL, so its code base is not
 compatible with that of PySAL.
+
+
+## Timeline
+
+- February 8-19 organizations apply
+- Feruary 29 organizations announced
+- March 14-25 students apply
+- April 22 students announced
+- April 22 - May 22 community bonding
+- May 23 - Aug 23 coding
+- Aug 30 results announced
+
+Source: https://summerofcode.withgoogle.com
