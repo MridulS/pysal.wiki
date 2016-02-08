@@ -1,7 +1,7 @@
 # Google Summer of Code 2016
 
 
-PySAL is inviting students join in PySAL's development by applying for
+PySAL is inviting students to join in PySAL's development by applying for
 [Google Summer of Code 2016](https://developers.google.com/open-source/gsoc/).
 As this is the first year PySAL will be seeking  to participate, we hope
 to work under the umbrella of the
@@ -32,7 +32,7 @@ of the process and interacting with the PySAL code base and
 
 Students should start by reading the
 [guidelines](https://wiki.python.org/moin/SummerOfCode/Expectations) for
-participation. Google also provides guideslines to
+participation. Google also provides guidelines to
 [help with writing a proposal](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/)
 as part of their
 [GSoC Student Guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/).
@@ -88,7 +88,7 @@ for PPA to rival other languages/packages!
 
 ### Spatial Interaction Modeling
 
-Spatial Interaction (SpInt) modeling seeks to model and predcit the flow or
+Spatial Interaction (SpInt) modeling seeks to model and predict the flow or
 movement of individuals, goods, or information through space. It provides a
 common conceptual framework that is utilized within a diversity of disciplines such as
 economics, geography, and urban planning, to name a few. At the same time,
@@ -158,7 +158,7 @@ Difficulty level: **advanced**
 
 ### Geovisualization Module
 
-PySAL was originally conceived as a library implementing advances spatial
+PySAL was originally conceived as a library implementing advanced spatial
 statistics and econometric methods. Given that there were many different
 visualization toolkits in the Python ecosystem as well as GIS packages,
 visualization was not a focus of our library. However, over time users of PySAL
@@ -192,7 +192,7 @@ This effort will align with a recent [NSF project](http://sjsrey.github.io/pages
 Specific activities:
 
 - Refactor core analytical functionality of STARS to use PySAL.spatial_dynamics (and related modules)
-- Explore alternative visualization toolkits for that update the current visualization capabilities of STARS
+- Explore alternative visualization toolkits that update the current visualization capabilities of STARS
 - Redesign space-time data structures of STARS with a possible upstream push back to PySAL
 
 
@@ -200,7 +200,7 @@ Difficulty level: **intermediate**
 
 ### PySAL Documentation/Educational Materials
 
-Good documentation is integral to any sucessfull software project.
+Good documentation is integral to any sucessful software project.
 While PySAL's documentation is quite comprehensive, it can always be made
 better! This potential GSoC project would involve assessing and building-
 out existing PySAL documentation, as well as linking in-code documentation
@@ -215,13 +215,13 @@ Specific activities/goals include:
 - sphinx documentation
 - data set cleanup/enhancement
 - develop additional use cases
-- assess and improve documentation consistence/style
+- assess and improve documentation consistency/style
 
 Difficulty level: **beginner**
 
 Knowledge of (or the willingness to learn)
 [sphinx](http://www.sphinx-doc.org/en/stable/) is required. This project
-requires minimal dev. experience, but would benenfit from a PySAL user's
+requires minimal development experience, but would benenfit from a PySAL user's
 perspective.
 
 Expected outcomes: even better PySAL documentation and more examples, Notebooks,
@@ -239,10 +239,10 @@ GSoC Project Idea is to integrate R-Style formula into PySAL in a similar way
 to statsmodels. 
 
 Statsmodels uses a separate `formula` module instead of the usual statsmodels
-API. The models wrapped in the formula module accepts a string which describes
+API. The models wrapped in the formula module accept a string which describes
 the model in terms of a `patsy` formula. They also accept a `df` argument which
 takes a [pandas](http://pandas.pydata.org) data frame. There are a few key
-differences, between statsmodels and PySAL (namely the spatial component), and
+differences between statsmodels and PySAL (namely the spatial component), and
 so this project will likely involve a significant amount of 'scoping' of the
 problem to decide exactly how to proceed (e.g., do we integrate
 [GeoPandas](http://geopandas.org)/Pandas data frames or stick with existing
