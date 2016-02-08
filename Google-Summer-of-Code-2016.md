@@ -49,12 +49,10 @@ of the following topics are relatively high on our priority list.
 Our priority list is flexible, and it is important that the topic
 matches the interest and background of the student.
 
-To add or edit projects, please edit this page on
-GitHub by making pull requests. When considering the following projects,
-don't be put off by the knowledge prerequisites -- you don't need to be an
-expert, and there is some scope for research and learning within the GSoC
-period. However, familiarity with and interest in the subject area and
-involved technologies will be helpful!
+When considering the following projects, don't be put off by the knowledge
+prerequisites -- you don't need to be an expert, and there is some scope for
+research and learning within the GSoC period. However, familiarity with and
+interest in the subject area and involved technologies will be helpful!
 
 ### Point Pattern Analysis (PPA) Module
 
@@ -96,7 +94,7 @@ common conceptual framework that is utilized within a diversity of disciplines s
 economics, geography, and urban planning, to name a few. At the same time,
 numerous technical specifications have been proposed, along with various
 conceptual enahancements based on geographic and statistical theory. At present,
-there is only Python code avaialble for [lecacy methods](https://github.com/pysal/pysal/tree/master/pysal/contrib/spint), so the primary goal of this project would be to make different spatial interaction modeling methods more widely avaialble. 
+there is only Python code avaialble for [legacy methods](https://github.com/pysal/pysal/tree/master/pysal/contrib/spint), so the primary goal of this project would be to make different spatial interaction modeling methods more widely avaialble. 
 
 Specific activities/goals include:
 
@@ -158,9 +156,27 @@ Specific activities for include:
 
 ### Geovisualization Module
 
-- Viz
-- other libraries
-- api
+PySAL was originally conceived as a library implementing advances spatial
+statistics and econometric methods. Given that there were many different
+visualization toolkits in the Python ecosystem as well as GIS packages,
+visualization was not a focus of our library. However, over time users of PySAL
+wanted the ability to visualize the results of the computations that the
+analytical components provided. In response a contributed module
+[viz](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project) was
+developed to explore alternative approaches towards providing light-weight
+visualization for PySAL.
+
+The goal of the viz module is to provide a simple to use and lightweight
+interface that connects PySAL to different popular visualization toolkits.
+While much progress has been made, there is more that can be done on the viz
+project as the visualization space is one that is constantly evolving.
+
+Specific activities for the viz project include:
+
+- Refinement and extension of the matplotlib interface
+- Development of interactive visualizations in jupyter
+- Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3) 
+
 
 ### Regionalization
 
