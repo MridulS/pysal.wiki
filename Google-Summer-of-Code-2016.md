@@ -1,7 +1,7 @@
 # Google Summer of Code 2016
 
 
-PySAL is inviting students to join in PySAL's development by applying for
+[PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
 [Google Summer of Code 2016](https://developers.google.com/open-source/gsoc/).
 As this is the first year PySAL will be seeking  to participate, we hope
 to work under the umbrella of the
