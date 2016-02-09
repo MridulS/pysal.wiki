@@ -86,7 +86,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [Serge Rey](https://github.com/sjsrey), [Carson Farmer](https://github.com/carsonfarmer)
+Mentors: [Serge Rey](https://github.com/sjsrey), [David Folch](https://github.com/dfolch)
 
 ### Spatial Interaction Modeling
 
@@ -245,7 +245,7 @@ likely require significant work *beyond* GSoC, so be prepared!
 Expected outcomes: a new R-Style formula API for PySAL, likely implemented
 as a contrib module.
 
-Mentors: [Carson Farmer](https://github.com/carsonfarmer), [Dani Arribas-Bel](https://github.com/darribas)
+Mentors: [Carson Farmer](https://github.com/carsonfarmer), [David Folch](https://github.com/dfolch)
 
 ### Other
 
