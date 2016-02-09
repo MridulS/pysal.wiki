@@ -120,7 +120,7 @@ Expected outcomes: a collection of tools for spatial interaction modeling that
 utilize existing PySAL infrastrucutre, build upon its spatial regression
 classes, and provides additional techniques that are otherwise unavailable. 
 
-Mentors: [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer), [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas)
+Mentors: [Carson Farmer](https://github.com/carsonfarmer), [Dani Arribas-Bel](https://github.com/darribas)
 
 ### Light \& Fast Geocomputation
 
@@ -160,7 +160,7 @@ Specific activities for include:
 
 Difficulty level: **advanced**
 
-Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Carson Farmer](https://github.com/carsonfarmer)
 
 
 ### Geovisualization Module
@@ -188,7 +188,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas), [Philip Stephens](https://github.com/orgs/pysal/people/pastephens)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Philip Stephens](https://github.com/pastephens)
 
 ### Space-Time Analytics and Visualization
 
@@ -205,7 +205,7 @@ Specific activities:
 
 Difficulty level: **intermediate**
 
-Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Philip Stephens](https://github.com/orgs/pysal/people/pastephens)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Philip Stephens](https://github.com/pastephens)
 
 ### Integrating R-style Formulas Into PySAL
 
@@ -245,7 +245,7 @@ likely require significant work *beyond* GSoC, so be prepared!
 Expected outcomes: a new R-Style formula API for PySAL, likely implemented
 as a contrib module.
 
-Mentors: [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer), [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas)
+Mentors: [Carson Farmer](https://github.com/carsonfarmer), [Dani Arribas-Bel](https://github.com/darribas)
 
 ### Other
 
