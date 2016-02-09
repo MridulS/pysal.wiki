@@ -86,7 +86,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [Serge Rey](https://github.com/sjsrey), [David Folch](https://github.com/dfolch)
+Mentors: [David Folch](https://github.com/dfolch), [Jay Laura](https://github.com/jlaura)
 
 ### Spatial Interaction Modeling
 
@@ -160,7 +160,7 @@ Specific activities for include:
 
 Difficulty level: **advanced**
 
-Mentors: [Serge Rey](https://github.com/sjsrey), [Carson Farmer](https://github.com/carsonfarmer)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Jay Laura](https://github.com/jlaura)
 
 
 ### Geovisualization Module
