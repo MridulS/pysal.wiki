@@ -54,6 +54,8 @@ prerequisites -- you don't need to be an expert, and there is some scope for
 research and learning within the GSoC period. However, familiarity with and
 interest in the subject area and involved technologies will be helpful!
 
+
+
 ### Point Pattern Analysis (PPA) Module
 
 Point pattern analysis (PPA) is the study of the spatial arrangements of
@@ -84,7 +86,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-
+Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer)
 
 ### Spatial Interaction Modeling
 
@@ -117,6 +119,8 @@ existing PySAL infrastructure.
 Expected outcomes: a collection of tools for spatial interaction modeling that
 utilize existing PySAL infrastrucutre, build upon its spatial regression
 classes, and provides additional techniques that are otherwise unavailable. 
+
+Mentors: [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer), [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas)
 
 ### Light \& Fast Geocomputation
 
@@ -156,6 +160,9 @@ Specific activities for include:
 
 Difficulty level: **advanced**
 
+Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer)
+
+
 ### Geovisualization Module
 
 PySAL was originally conceived as a library implementing advanced spatial
@@ -179,9 +186,9 @@ Specific activities for the viz project include:
 - Development of interactive visualizations in jupyter
 - Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3) 
 
-
 Difficulty level: **intermediate**
 
+Mentors: [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas), [Philip Stephens](https://github.com/orgs/pysal/people/pastephens)
 
 ### Space-Time Analytics and Visualization
 
@@ -198,34 +205,7 @@ Specific activities:
 
 Difficulty level: **intermediate**
 
-### PySAL Documentation/Educational Materials
-
-Good documentation is integral to any sucessful software project.
-While PySAL's documentation is quite comprehensive, it can always be made
-better! This potential GSoC project would involve assessing and building-
-out existing PySAL documentation, as well as linking in-code documentation
-to the growing suite of Jupyter Notebooks and PySAL examples available
-within PySAL. This project would also involve ensuring a consistent
-documentation experience for users and developers alike. Ideally, this
-project would also lead to the development of educational materials/resources.
-
-Specific activities/goals include:
-
-- enhance notebook repository
-- sphinx documentation
-- data set cleanup/enhancement
-- develop additional use cases
-- assess and improve documentation consistency/style
-
-Difficulty level: **beginner**
-
-Knowledge of (or the willingness to learn)
-[sphinx](http://www.sphinx-doc.org/en/stable/) is required. This project
-requires minimal development experience, but would benenfit from a PySAL user's
-perspective.
-
-Expected outcomes: even better PySAL documentation and more examples, Notebooks,
-and educational resources!
+Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Philip Stephens](https://github.com/orgs/pysal/people/pastephens)
 
 ### Integrating R-style Formulas Into PySAL
 
@@ -264,6 +244,8 @@ likely require significant work *beyond* GSoC, so be prepared!
 
 Expected outcomes: a new R-Style formula API for PySAL, likely implemented
 as a contrib module.
+
+Mentors: [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer), [Dani Arribas-Bel](https://github.com/orgs/pysal/people/darribas)
 
 ### Other
 
