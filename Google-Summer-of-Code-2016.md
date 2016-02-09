@@ -86,7 +86,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [Serge Rey](https://github.com/orgs/pysal/people/sjsrey), [Carson Farmer](https://github.com/orgs/pysal/people/carsonfarmer)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Carson Farmer](https://github.com/carsonfarmer)
 
 ### Spatial Interaction Modeling
 
