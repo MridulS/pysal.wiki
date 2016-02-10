@@ -5,7 +5,7 @@
 [Google Summer of Code 2016](https://developers.google.com/open-source/gsoc/).
 As this is the first year PySAL will be seeking  to participate, we hope
 to work under the umbrella of the
-[Python Software Foundation](https://wiki.python.org/moin/SummerOfCode/2016).
+[Python Software Foundation](https://wiki.python.org/moin/SummerOfCode/2016) (PSF).
 
 ## Introduction
 
@@ -40,6 +40,9 @@ It is a good idea to start on your proposal early, post a draft to the
 [pysal-dev mailing list](https://groups.google.com/forum/#!forum/pysal-dev)
 and iterate based on the feedback you receive. This will not only improve
 the quality of your proposal, but also help you find a suitable mentor.
+
+Please note that as a sub-organization of the PSF (and active members of the Python community), we ask that all mentors and students working with PySAL abide by the
+[Python Community Code of Conduct](https://www.python.org/psf/codeofconduct/). 
 
 ## Project Ideas
 
