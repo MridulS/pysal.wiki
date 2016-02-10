@@ -125,46 +125,6 @@ classes, and provides additional techniques that are otherwise unavailable.
 
 Mentors: [Carson Farmer](https://github.com/carsonfarmer), [Dani Arribas-Bel](https://github.com/darribas)
 
-### Light \& Fast Geocomputation
-
-At our core, PySAL is a spatial analytics library. Spatial statistical
-techniques often require a way to quantify spatial relationships. This usually
-takes the form of constructing "Spatial Weights" that describe the topological
-and geographic relationships between entities. Right now, our weights
-construction tools are strongly reliant on a single input data type: shapefiles.
-But, shapefiles are not the future of spatial data, due to strong limitations on
-their size and their structure. Thus, we need to generalize the spatial weights
-object, and build tools that can construct spatial weights from arbitrary
-collections of geometries. 
-
-To make these weights constructors fast and efficient, this project could also
-encompass constructing computational geometry tools that preserve our goal of
-implementations that stay firmly within the set of easily-accessible PyData
-tools. Thus, implementing the Dimensionally-Extended Nine-Intersection Model,
-commonly used to describe planar geometric operations, either in Python or
-Cython would help provide for flexible spatial weights constructors, and open
-the possibility of using spatial weights in configurations where topological
-relationships are flexible. 
-
-Specific activities for include:
-
-- Construction of fast and robust spatial weighting algorithms
-- Coverage of a full range of weighting functions:
-    * Contiguity/Adjacency
-    * Distance with kernel function
-    * Binary Minimum Threshold Distance
-    * Continuous Minimum Threshold Distance
-    * K-Nearest Neighbors
-- Full coverage of the DE9IM topological relation set
-- Higher-level tabular functions useful in spatial data science:
-    * spatial query
-    * spatial join
-    * spatial groupby
-
-Difficulty level: **advanced**
-
-Mentors: [Serge Rey](https://github.com/sjsrey), [Jay Laura](https://github.com/jlaura)
-
 
 ### Geovisualization Module
 
@@ -249,6 +209,47 @@ Expected outcomes: a new R-Style formula API for PySAL, likely implemented
 as a contrib module.
 
 Mentors: [Carson Farmer](https://github.com/carsonfarmer), [David Folch](https://github.com/dfolch)
+
+### Light \& Fast Geocomputation
+
+At our core, PySAL is a spatial analytics library. Spatial statistical
+techniques often require a way to quantify spatial relationships. This usually
+takes the form of constructing "Spatial Weights" that describe the topological
+and geographic relationships between entities. Right now, our weights
+construction tools are strongly reliant on a single input data type: shapefiles.
+But, shapefiles are not the future of spatial data, due to strong limitations on
+their size and their structure. Thus, we need to generalize the spatial weights
+object, and build tools that can construct spatial weights from arbitrary
+collections of geometries. 
+
+To make these weights constructors fast and efficient, this project could also
+encompass constructing computational geometry tools that preserve our goal of
+implementations that stay firmly within the set of easily-accessible PyData
+tools. Thus, implementing the Dimensionally-Extended Nine-Intersection Model,
+commonly used to describe planar geometric operations, either in Python or
+Cython would help provide for flexible spatial weights constructors, and open
+the possibility of using spatial weights in configurations where topological
+relationships are flexible. 
+
+Specific activities for include:
+
+- Construction of fast and robust spatial weighting algorithms
+- Coverage of a full range of weighting functions:
+    * Contiguity/Adjacency
+    * Distance with kernel function
+    * Binary Minimum Threshold Distance
+    * Continuous Minimum Threshold Distance
+    * K-Nearest Neighbors
+- Full coverage of the DE9IM topological relation set
+- Higher-level tabular functions useful in spatial data science:
+    * spatial query
+    * spatial join
+    * spatial groupby
+
+Difficulty level: **advanced**
+
+Mentors: [Serge Rey](https://github.com/sjsrey), [Jay Laura](https://github.com/jlaura)
+
 
 ### Other
 
