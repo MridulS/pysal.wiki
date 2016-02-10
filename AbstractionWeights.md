@@ -1,6 +1,5 @@
 # Abstraction of W Construction
 
-**Note that as of 2015-10-07, this branch is on hold so that work on the [2-3 port](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes) can be moved forward.**
 
 ## Motivation
 
