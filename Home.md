@@ -11,6 +11,7 @@
 
 - [Weights Abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights)
 - [Point Pattern Module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
+- <s>[Porting to Python 3](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes)</s>
 
 ## Developer Meetings
 
