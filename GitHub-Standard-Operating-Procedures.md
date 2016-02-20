@@ -42,7 +42,7 @@ On your local client proceed as follows:
  3. Make your changes. Note that before doing a pull request (below) you also want to ensure that any changes that have been accepted upstream can be integrated with any changes you are making now. So be sure to
     ```git pull upstream master``` into your working branch.
  4. When you are happy with your changes run the tests on your client
-    ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```.  If you also wish to run the code coverage tools instead run ```nosetests --with-coverage --cover-package=pysal```. ([nose-exclude](https://pypi.python.org/pypi/nose-exclude) is required to run the tests: ```pip install nose-exclude```)
+    ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```.  If you also wish to run the code coverage tools instead run ```nosetests --with-coverage --cover-package=pysal```. ([nose-exclude](https://pypi.python.org/pypi/nose-exclude) is required to run the tests: ```pip install nose-exclude```). **If you have set up travis-ci.org testing like described in the next section, you can skip this step.**
  5. If the tests pass you can push the branch to the PySAL repository on *your* personal GitHub account
  3. Check which files have been changed
     ```git status```
@@ -60,11 +60,26 @@ To setup Travis on your personal fork, first log in to Travis using your Github 
 
 ![travis highlight](http://i.imgur.com/v9McGrA.png)
 
-Then, once that's setup, modify your branch's `.travis.yml` file to notify you when the repo gets tested. Feel free to modify the recipients to include only those people who you want to notify for your personal branch. 
+Then, once that's setup, edit the `.travis.yml` configuration file in the root of the project. To do this, open the file in a text editor. At the bottom, find the `notifications` section. It should look something like this:
 
-If you'd like to get notifications for the upstream repo, add yourself to the [upstream file](https://github.com/pysal/pysal/blob/master/.travis.yml)
+```
+notifications: 
+    email: 
+          - Alice@example.com
+          - Bob@example.com
+```
+to get emails about the test status of your fork, add your name to the list by entering your email on a new indented line. So, if your email was `Cindy@example.com`, the new notifications section would look like this:
+```
+notifications: 
+    email: 
+          - Alice@example.com
+          - Bob@example.com
+          - Cindy@example.com
+```
+Then, add & commit the changes. When you push to your repo, you will have enabled the Travis CI integration, and will recieve emails about the status of your tests. 
 
-Once you've signed in to travis and changed your personal fork's `.travis.yml` file, you should recieve notifications and the ability to view tests on your own travis account. 
+If you'd like to not notify other developers about your tests, you can remove emails from the section as well. If you'd like to get notifications whenever a developer starts a build, you can submit a pull request to add your email upstream. 
+
 
 ## Pull Request
 
