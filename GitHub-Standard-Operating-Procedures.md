@@ -1,12 +1,16 @@
 ## Introduction
 PySAL went to the [Pull Request model](https://help.github.com/articles/using-pull-requests) at the 2013 SciPy Conference. Basically this involves the following components
 
- - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal)
- - Personal GitHub accounts for each developer
- - Local desktop or laptop git clients
+ - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal) and [dev branch](https://github.com/pysal/pysal/tree/dev
+
+The ```master``` branch at upstream is to be in a production-ready state at all times. 
+
+The ```dev``` branch reflects a state where the latest delivered development changes for the next release reside. This is sometimes referred to as the integration branch.
+
+When enough new features are incorporated into the dev branch, a rolling release is generated via a merge back into the master branch.
 
 A high level overview of our model and these components is as follows. All work will be submitted via pull requests.
-Developers will work on branches on their local clients, push these branches to their GitHub repos and issue a pull request to the organization GitHub account. One of the other developers must review the Pull Request and merge it or, if there are issues, discuss them with the submitter. This will ensure that the developers have a better understanding of the code base *and* we catch problems before they enter ```master```.
+Developers will work on branches on their local clients, push these branches to their GitHub repos and issue a pull request to the organization GitHub account. One of the other developers must review the Pull Request and merge it or, if there are issues, discuss them with the submitter. This will ensure that the developers have a better understanding of the code base *and* we catch problems before they enter ```dev```.
 
 Setting this all up is described in more detail below.
 
@@ -32,15 +36,15 @@ On your local client proceed as follows:
 
  1. Add an upstream remote repository pointing to the PySAL organization repos
     ```git remote add upstream https://github.com/pysal/pysal.git```  
- 2. Pull from upstream to get the latest master
-    ```git pull --rebase upstream master```
+ 2. Pull from upstream to get the latest dev
+    ```git pull --rebase upstream dev```
  1. Create a branch on your client
     ```git branch bugfix```
     where ```bugfix``` is the name you want to use for the branch.
  2. Switch to this branch
     ```git checkout bugfix```
  3. Make your changes. Note that before doing a pull request (below) you also want to ensure that any changes that have been accepted upstream can be integrated with any changes you are making now. So be sure to
-    ```git pull upstream master``` into your working branch.
+    ```git pull upstream dev``` into your working branch.
  4. When you are happy with your changes run the tests on your client
     ```nosetests pysal/```  where pysal is the toplevel directory of your code base in the branch. You need to be in the toplevel directory, so if you cloned into ```/home/user/code/pysal``` you need to run nosetest from within ```/home/user/code/pysal```.  If you also wish to run the code coverage tools instead run ```nosetests --with-coverage --cover-package=pysal```. ([nose-exclude](https://pypi.python.org/pypi/nose-exclude) is required to run the tests: ```pip install nose-exclude```). **If you have set up travis-ci.org testing like described in the next section, you can skip this step.**
  5. If the tests pass you can push the branch to the PySAL repository on *your* personal GitHub account
@@ -85,13 +89,13 @@ If you'd like to not notify other developers about your tests, you can remove em
 
 - After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
 - If the pull request is closing an issue, include a comment with ```fixes #issue_number```.  This comment will close the issue when the pull request is merged.  For more information see [here](https://github.com/blog/1506-closing-issues-via-pull-requests)
-- If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization master branch
+- If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization ```dev``` branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
-- You will also want to pull from the organization master branch to have these changes reflected in your local (laptop/desktop) master branch:
-   -  ```git checkout master```
-   -  ```git pull --rebase upstream master```
+- You will also want to pull from the organization ```dev``` branch to have these changes reflected in your local (laptop/desktop) master branch:
+   -  ```git checkout dev```
+   -  ```git pull --rebase upstream dev```
 - Then push from your local client to your GitHub account
-  ```git push origin master```
-- At this point the three master branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
+  ```git push origin dev```
+- At this point the three dev branches (one on organization, one on your GitHub account, and one on your client) are all in sync.
 - Move on to the next feature or bug fix.
