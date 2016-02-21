@@ -1,7 +1,7 @@
 ## Introduction
-PySAL went to the [Pull Request model](https://help.github.com/articles/using-pull-requests) at the 2013 SciPy Conference. Basically this involves the following components
+PySAL went to the [Pull Request model](https://help.github.com/articles/using-pull-requests) at the 2013 SciPy Conference. Basically this involves the following components.
 
- - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal) and [dev branch](https://github.com/pysal/pysal/tree/dev
+ - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal) and [dev branch](https://github.com/pysal/pysal/tree/dev)
 
 The ```master``` branch at upstream is to be in a production-ready state at all times. 
 
