@@ -1,6 +1,11 @@
 This is where we keep information on the branches that hope to get merged in a development cycle. 
 
 To get something flagged for release, add your work to this page so that other developers know!
+1.12
+------
+- To be determined
+- [Google Summer of Code work](https://github.com/pysal/pysal/wiki/Google-Summer-of-Code-2016)
+- [AAG Sprint work](https://github.com/pysal/pysal/wiki/PySAL-Sprint-AAG-2016)
 
 1.11
 ------
