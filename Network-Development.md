@@ -25,6 +25,8 @@ The Graph class uses a dict-of-dict-of-dict data structure.
         dict which holds attrbute values keyed by attribute name.
         It should require no arguments and return a dict-like object.
 ```
+---
 
-
-[Automating Multiple Single-Objective Spatial Optimization Models for Efficiency and Reproducibility](http://nbviewer.jupyter.org/github/jGaboardi/AAG_16/blob/master/AAG_16.ipynb)
+# Example Notebook for AAG16 -- James Gaboardi
+## Integration of `pysal.Network` and `Gurobi` with visualizations in `bokeh`
+#### [Automating Multiple Single-Objective Spatial Optimization Models for Efficiency and Reproducibility](http://nbviewer.jupyter.org/github/jGaboardi/AAG_16/blob/master/AAG_16.ipynb)
