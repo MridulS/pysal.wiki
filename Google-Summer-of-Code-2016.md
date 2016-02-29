@@ -277,3 +277,7 @@ compatible with that of PySAL.
 - Aug 30 results announced
 
 Source: https://summerofcode.withgoogle.com
+
+## Student Application Template
+
+Python Software Foundation's student [application template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016).
