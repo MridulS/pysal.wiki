@@ -1,4 +1,4 @@
-# Google Summer of Code 2016
+# Google Summer of Code 2015
 
 
 [PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
